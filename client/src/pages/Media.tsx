@@ -1,4 +1,4 @@
-import { useEffect, type ReactNode } from "react";
+import { type ReactNode } from "react";
 import { Instagram, Mail, Youtube } from "lucide-react";
 import { Entry } from "@/components/Plain";
 import PianoYoutubeSection from "@/components/PianoYoutubeSection";
@@ -321,17 +321,16 @@ export const episodeUrl = (episode: { id: string }) => `https://open.spotify.com
 const instagramProfile = {
   username: "lana_yaps",
   name: "Lana Yepifanova",
-  bio: "just a hobby, not an expert",
   email: "yepifanova.lana@gmail.com",
   stats: [
     { value: "21", label: "posts" },
-    { value: "21.7K", label: "followers" },
+    { value: "21.6K", label: "followers" },
     { value: "327", label: "following" },
   ],
 };
 
 function InstagramProfile() {
-  const { username, name, bio, email, stats } = instagramProfile;
+  const { username, name, email, stats } = instagramProfile;
   const profileUrl = `https://www.instagram.com/${username}/`;
 
   return (
@@ -373,8 +372,6 @@ function InstagramProfile() {
           ))}
         </div>
         <p className="mt-4 text-sm">
-          {bio}
-          <br />
           💌 <a href={`mailto:${email}`}>{email}</a>
         </p>
         <a
@@ -394,7 +391,6 @@ function InstagramProfile() {
 const youtubeProfile = {
   handle: "lana_yaps",
   name: "Lana Yepifanova",
-  bio: "just a hobby, not an expert",
   email: "yepifanova.lana@gmail.com",
   stats: [
     { value: "1.32K", label: "subscribers" },
@@ -403,7 +399,7 @@ const youtubeProfile = {
 };
 
 function YoutubeProfile() {
-  const { handle, name, bio, email, stats } = youtubeProfile;
+  const { handle, name, email, stats } = youtubeProfile;
   const channelUrl = `https://www.youtube.com/@${handle}`;
 
   return (
@@ -435,8 +431,6 @@ function YoutubeProfile() {
           ))}
         </div>
         <p className="mt-4 text-sm">
-          {bio}
-          <br />
           💌 <a href={`mailto:${email}`}>{email}</a>
         </p>
         <a
@@ -452,33 +446,77 @@ function YoutubeProfile() {
   );
 }
 
-// TikTok's official creator embed: a blockquote that their embed.js script turns into a profile card.
-function TikTokProfile({ username }: { username: string }) {
-  useEffect(() => {
-    const script = document.createElement("script");
-    script.src = "https://www.tiktok.com/embed.js";
-    script.async = true;
-    document.body.appendChild(script);
-    return () => script.remove();
-  }, []);
+// Hand-built to the same 288x388 as the Instagram and YouTube cards. Update the numbers here when they change.
+const tiktokProfile = {
+  username: "lana_yaps",
+  name: "Lana Yepifanova",
+  email: "yepifanova.lana@gmail.com",
+  stats: [
+    { value: "9", label: "following" },
+    { value: "262", label: "followers" },
+    { value: "8,055", label: "likes" },
+  ],
+};
 
+function TikTokProfile() {
+  const { username, name, email, stats } = tiktokProfile;
   const profileUrl = `https://www.tiktok.com/@${username}`;
 
   return (
-    <div className="w-[288px] overflow-hidden border border-gray-400 bg-white">
-      <blockquote
-        className="tiktok-embed !m-0"
-        cite={profileUrl}
-        data-unique-id={username}
-        data-embed-type="creator"
-        style={{ maxWidth: 780, minWidth: 288 }}
+    <div className="relative flex h-[388px] w-[288px] flex-col items-center border border-gray-400 bg-white text-center font-sans text-black">
+      <img src="/images/profile-banner.jpg" alt="" className="h-[96px] w-full object-cover" />
+      <a
+        href={profileUrl}
+        target="_blank"
+        rel="noopener noreferrer"
+        aria-label={`@${username} on TikTok`}
+        className="absolute right-3 top-3 rounded-md bg-white p-1"
       >
-        <section>
-          <a href={profileUrl} target="_blank" rel="noopener noreferrer">
-            @{username} on TikTok
-          </a>
-        </section>
-      </blockquote>
+        <svg viewBox="0 0 24 24" className="h-6 w-6" aria-hidden>
+          <path
+            fill="#25f4ee"
+            transform="translate(-0.8 0.8)"
+            d="M19.6 6.7a4.8 4.8 0 0 1-3.8-4.2V2h-3.4v13.4a2.9 2.9 0 1 1-2-2.8V9.1a6.3 6.3 0 1 0 5.4 6.2V8.9a8.2 8.2 0 0 0 4.8 1.5V7a4.8 4.8 0 0 1-1-.3z"
+          />
+          <path
+            fill="#fe2c55"
+            transform="translate(0.8 -0.8)"
+            d="M19.6 6.7a4.8 4.8 0 0 1-3.8-4.2V2h-3.4v13.4a2.9 2.9 0 1 1-2-2.8V9.1a6.3 6.3 0 1 0 5.4 6.2V8.9a8.2 8.2 0 0 0 4.8 1.5V7a4.8 4.8 0 0 1-1-.3z"
+          />
+          <path
+            fill="#000"
+            d="M19.6 6.7a4.8 4.8 0 0 1-3.8-4.2V2h-3.4v13.4a2.9 2.9 0 1 1-2-2.8V9.1a6.3 6.3 0 1 0 5.4 6.2V8.9a8.2 8.2 0 0 0 4.8 1.5V7a4.8 4.8 0 0 1-1-.3z"
+          />
+        </svg>
+      </a>
+      <img
+        src="/images/instagram-avatar.png"
+        alt={`${name} on TikTok`}
+        className="-mt-[46px] h-[92px] w-[92px] rounded-full border-4 border-white object-cover"
+      />
+      <div className="flex w-full flex-1 flex-col items-center px-4 pb-4">
+        <div className="mt-3 text-lg font-bold leading-tight">{username}</div>
+        <div className="text-sm text-gray-600">{name}</div>
+        <div className="mt-4 flex w-full justify-around">
+          {stats.map((stat) => (
+            <div key={stat.label}>
+              <div className="text-base font-bold leading-tight">{stat.value}</div>
+              <div className="text-xs text-gray-600">{stat.label}</div>
+            </div>
+          ))}
+        </div>
+        <p className="mt-4 text-sm">
+          💌 <a href={`mailto:${email}`}>{email}</a>
+        </p>
+        <a
+          href={profileUrl}
+          target="_blank"
+          rel="noopener noreferrer"
+          className="mt-auto block w-full rounded-lg bg-[#fe2c55] py-2 text-sm font-semibold !text-white !no-underline"
+        >
+          Follow
+        </a>
+      </div>
     </div>
   );
 }
@@ -558,12 +596,11 @@ function ContactCard() {
 
 // Profile cards for the Personal Branding entry, with the contact card at the end of the row.
 export function ProfileCards({ lastCard }: { lastCard?: ReactNode }) {
-  // The profile cards always sit side by side; on phones the row scrolls sideways. TikTok's creator
-  // card is a fixed 288x388, so the Instagram and YouTube cards are built to the same size.
+  // The profile cards always sit side by side; on phones the row scrolls sideways. all three cards are hand-built at a fixed 288x388.
   return (
     <div className="plain-row items-start gap-4">
       <InstagramProfile />
-      <TikTokProfile username="lana_yaps" />
+      <TikTokProfile />
       <YoutubeProfile />
       {lastCard}
     </div>

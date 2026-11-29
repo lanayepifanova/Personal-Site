@@ -298,6 +298,18 @@ export const reels = [
     id: "Dfn7zmrBicn",
     url: "https://www.instagram.com/reel/Dfn7zmrBicn/?utm_source=ig_web_copy_link&mdxt=MzRlODBiNWFlZA==&srtk=MzRlODBiNWFlZA==",
   },
+  {
+    id: "Df2GJh-BvQs",
+    url: "https://www.instagram.com/reel/Df2GJh-BvQs/?utm_source=ig_web_copy_link&bqrl=MzRlODBiNWFlZA==&avpt=MzRlODBiNWFlZA==",
+  },
+  {
+    id: "DgC-EQ6h0_M",
+    url: "https://www.instagram.com/reel/DgC-EQ6h0_M/?utm_source=ig_web_copy_link&cnvx=MzRlODBiNWFlZA==&avpt=MzRlODBiNWFlZA==",
+  },
+  {
+    id: "DgNRVZAhyO1",
+    url: "https://www.instagram.com/reel/DgNRVZAhyO1/?utm_source=ig_web_copy_link&jplx=MzRlODBiNWFlZA==&avpt=MzRlODBiNWFlZA==",
+  },
 ];
 
 export const reelEmbedUrl = (reel: { id: string; type?: string }) =>

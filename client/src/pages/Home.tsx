@@ -32,15 +32,7 @@ export default function Home() {
         <a href="https://www.rice.edu/" target="_blank" rel="noopener noreferrer">
           Rice University
         </a>{" "}
-        (Will Rice College) based in Houston, Texas. I am currently training for{" "}
-        <a href="https://a1amarathon.com/a1a-marathon/" target="_blank" rel="noopener noreferrer">
-          The Publix Fort Lauderdale A1A Marathon
-        </a>{" "}
-        in Feb 2027 and the{" "}
-        <a href="https://liftingcast.com/meets/mvpimj9k0kpt/roster" target="_blank" rel="noopener noreferrer">
-          TSS Southern Collegiate Powerlifting Cup
-        </a>{" "}
-        in Dec 2026.
+        (Will Rice College) based in Houston, Texas.
       </p>
 
       <section id="building" className="space-y-6 pt-4">

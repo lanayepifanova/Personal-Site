@@ -335,9 +335,9 @@ const instagramProfile = {
   name: "Lana Yepifanova",
   email: "yepifanova.lana@gmail.com",
   stats: [
-    { value: "21", label: "posts" },
-    { value: "21.6K", label: "followers" },
-    { value: "327", label: "following" },
+    { value: "14", label: "posts" },
+    { value: "22K", label: "followers" },
+    { value: "334", label: "following" },
   ],
 };
 
@@ -464,9 +464,9 @@ const tiktokProfile = {
   name: "Lana Yepifanova",
   email: "yepifanova.lana@gmail.com",
   stats: [
-    { value: "9", label: "following" },
-    { value: "262", label: "followers" },
-    { value: "8,055", label: "likes" },
+    { value: "13", label: "following" },
+    { value: "361", label: "followers" },
+    { value: "8,743", label: "likes" },
   ],
 };
 

@@ -32,7 +32,8 @@ export default function Home() {
         <a href="https://www.rice.edu/" target="_blank" rel="noopener noreferrer">
           Rice University
         </a>{" "}
-        (Will Rice College) based in Houston, Texas.
+        (Will Rice College) based in Houston, Texas. I grew up in New York City around the Forest Hills area. I will
+        be based in San Francisco, California after graduating in May 2027.
       </p>
 
       <section id="building" className="space-y-6 pt-4">

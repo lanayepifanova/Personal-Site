@@ -469,8 +469,8 @@ const tiktokProfile = {
   email: "yepifanova.lana@gmail.com",
   stats: [
     { value: "13", label: "following" },
-    { value: "361", label: "followers" },
-    { value: "8,743", label: "likes" },
+    { value: "364", label: "followers" },
+    { value: "8,826", label: "likes" },
   ],
 };
 

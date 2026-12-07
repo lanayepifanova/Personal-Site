@@ -82,6 +82,14 @@ export const atlasLocations: TravelLocation[] = [
     offsetY: "6px",
   },
   {
+    city: "Fort Lauderdale",
+    country: "Florida",
+    lat: 26.1224,
+    lon: -80.1373,
+    offsetX: "5px",
+    offsetY: "-5px",
+  },
+  {
     city: "Chicago",
     country: "Illinois",
     lat: 41.8781,
@@ -218,6 +226,24 @@ export const atlasLocations: TravelLocation[] = [
     lon: 6.1432,
     offsetX: "-9px",
     offsetY: "-4px",
+  },
+  {
+    city: "Prague",
+    country: "Czech Republic",
+    lat: 50.0755,
+    lon: 14.4378,
+  },
+  {
+    city: "Budapest",
+    country: "Hungary",
+    lat: 47.4979,
+    lon: 19.0402,
+  },
+  {
+    city: "Dublin",
+    country: "Ireland",
+    lat: 53.3498,
+    lon: -6.2603,
   },
 ];
 

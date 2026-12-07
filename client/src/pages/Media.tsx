@@ -310,6 +310,10 @@ export const reels = [
     id: "DgNRVZAhyO1",
     url: "https://www.instagram.com/reel/DgNRVZAhyO1/?utm_source=ig_web_copy_link&jplx=MzRlODBiNWFlZA==&avpt=MzRlODBiNWFlZA==",
   },
+  {
+    id: "DgpmE_5hOnS",
+    url: "https://www.instagram.com/reel/DgpmE_5hOnS/?utm_source=ig_web_copy_link&avpt=MzRlODBiNWFlZA==",
+  },
 ];
 
 export const reelEmbedUrl = (reel: { id: string; type?: string }) =>

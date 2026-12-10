@@ -115,27 +115,6 @@ export default function PianoYoutubeSection() {
 
   return (
     <Entry title="Piano YouTube Channel" role="Pianist and Creator">
-      <p>
-        I started my piano YouTube channel to share performances beyond formal recitals and make classical music feel
-        more accessible online.
-      </p>
-      <ul className="list-disc pl-6">
-        <li>
-          <b>Performance:</b> Practice and perform classical pieces from start to finish, documenting my growth as a pianist
-            outside of formal recitals.
-        </li>
-        <li>
-          <b>Production:</b> Record, edit and publish both full-length performances and vertical Shorts, adapting the same
-            music to each format.
-        </li>
-        <li>
-          <b>Channel:</b> Manage titles, thumbnails and uploads so each performance is easy to find and approachable for
-            people new to classical music.
-        </li>
-        <li>
-          <b>Growth:</b> Reached 500+ subscribers and 130k+ views across 66 videos.
-        </li>
-      </ul>
       <div className="plain-row mt-4">
         {pianoLongFormVideos.map((url, index) => (
           <Thumbnail

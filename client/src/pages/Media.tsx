@@ -1,8 +1,6 @@
-import { type ReactNode } from "react";
 import { Instagram, Youtube } from "lucide-react";
 import { Entry } from "@/components/Plain";
 import PianoYoutubeSection from "@/components/PianoYoutubeSection";
-import { testimonials } from "@/data/ugc";
 
 // UILG reels, by likes, highest to lowest (counted December 2026).
 export const reels = [
@@ -588,44 +586,6 @@ function XProfile() {
   );
 }
 
-// Underlined word in a paragraph that opens the Popout with the matching id. Popouts are native
-// <dialog>s, so Esc closes them; they sit outside the paragraph because <p> can't hold a <dialog>.
-function PopoutLink({ target, children }: { target: string; children: ReactNode }) {
-  return (
-    <button
-      type="button"
-      onClick={() => (document.getElementById(target) as HTMLDialogElement | null)?.showModal()}
-      className="underline underline-offset-2 hover:text-[#555555]"
-    >
-      {children}
-    </button>
-  );
-}
-
-function Popout({ id, title, children }: { id: string; title: string; children: ReactNode }) {
-  return (
-    <dialog
-      id={id}
-      aria-label={title}
-      // A click on the dimmed backdrop lands on the <dialog> itself, so close it.
-      onClick={(event) => event.target === event.currentTarget && event.currentTarget.close()}
-      className="m-auto max-h-[85vh] w-[min(90vw,48rem)] border border-gray-400 bg-white p-0 text-black backdrop:bg-black/40"
-    >
-      <div className="space-y-4 p-6">
-        <div className="flex items-start justify-between gap-4">
-          <h4 className="text-[18px] font-bold leading-tight">{title}</h4>
-          <form method="dialog">
-            <button aria-label="Close" className="text-2xl leading-none hover:text-[#555555]">
-              ×
-            </button>
-          </form>
-        </div>
-        {children}
-      </div>
-    </dialog>
-  );
-}
-
 // Reel IDs: the startup sale first, then by likes, highest to lowest (counted December 2026).
 const instagramReels = [
   "DRdc6SXD8Sr",
@@ -695,113 +655,12 @@ export default function MediaSection() {
   return (
     <div className="space-y-10">
       <Entry title="Personal Branding" role="Marketing, Brand & Video">
-        <p>
-          As @lana_yaps, I make short videos on chips, data centers, GPU prices and the capital behind them,
-          translating the AI buildout between Wall Street and the founders and builders creating it. Here are my{" "}
-          <PopoutLink target="demographics">demographics</PopoutLink> and{" "}
-          <PopoutLink target="testimonials">testimonials</PopoutLink>.
-        </p>
-        <ul className="list-disc pl-6">
-          <li>
-            <b>Video:</b> Write, host and edit explainers that turn dense subjects like GPU pricing and data center financing
-            into short clips, with captions and framing native to Reels, Shorts, TikTok, X and LinkedIn, and pull quotes
-            flagged for follow-ups.
-          </li>
-          <li>
-            <b>Brand partnerships:</b> Run sponsored campaigns from idea to delivery for companies including Manus AI, Kalshi,
-            Moonshot AI, Runable and Genspark, with script revisions, retakes and turnarounds as fast as 6 hours.
-          </li>
-          <li>
-            <b>Design and AI:</b> Make social graphics, slide visuals and campaign assets, using AI image, video and audio tools
-            with precise prompts, iterating until the output is ready to publish and testing new tools as they come out.
-          </li>
-          <li>
-            <b>Operations:</b> Run the content calendar across platforms and campaigns, keep project files and asset libraries
-            organized for easy handoff, and proofread names, figures and brand consistency before anything goes out.
-          </li>
-          <li>
-            <b>Growth:</b> Track what performs, keep what works and test the next idea, building to 22K Instagram followers
-            with an audience that is 92% US-based.
-          </li>
-        </ul>
         <div className="mt-4">
           <ProfileGallery />
         </div>
-        <Popout id="demographics" title="Demographics">
-          <div className="grid grid-cols-1 items-start gap-4 sm:grid-cols-2">
-            <figure className="m-0 space-y-1">
-              <figcaption>
-                <b>Instagram</b>
-              </figcaption>
-              <img
-                src="/images/instagram-audience-country.png"
-                alt="Instagram audience by country: United States 92.0%, Canada 2.1%, United Kingdom 1.3%, Germany 1.2%, Australia 1.1%"
-                className="w-full border border-gray-400"
-                loading="lazy"
-              />
-            </figure>
-            <figure className="m-0 space-y-1">
-              <figcaption>
-                <b>TikTok</b>
-              </figcaption>
-              <img
-                src="/images/tiktok-audience-location.png"
-                alt="TikTok audience by location: United States 86.0%, United Kingdom 5.8%, Germany 3.4%, Netherlands 1.9%, France 1.6%, Canada 1.5%"
-                className="w-full border border-gray-400"
-                loading="lazy"
-              />
-            </figure>
-          </div>
-        </Popout>
-        <Popout id="testimonials" title="Testimonials">
-          <div className="space-y-6">
-            {testimonials.map((testimonial) => (
-              <blockquote key={testimonial.author} className="m-0 border-l-2 border-gray-400 pl-4">
-                <p>“{testimonial.quote}”</p>
-                <footer className="pt-1 text-[15px] text-gray-600">
-                  — {testimonial.author}, <i>{testimonial.company}</i>
-                </footer>
-              </blockquote>
-            ))}
-          </div>
-        </Popout>
       </Entry>
 
       <Entry title="Ultimate Ivy League Guide" role="Content Creator">
-        <p>
-          <a href="https://www.ultimateivyleagueguide.com" target="_blank" rel="noopener noreferrer">
-            Ultimate Ivy League Guide
-          </a>{" "}
-          is a college admissions coaching company featured in Forbes, Business Insider and Yahoo. I create its short-form
-          video.
-        </p>
-        <ul className="list-disc pl-6">
-          <li>
-            <b>The business:</b> Founder Elise Pham, a first-generation applicant admitted to Harvard, started it as a free social
-            media page and turned it into a company in 2024. Coaches now teach her Narrative Method to students from middle
-            school through college transfer.
-          </li>
-          <li>
-            <b>How content supports it:</b> The company grew out of social media, and short video is still how students and families
-            meet it: each reel gives useful advice for free, builds trust and points toward its guides, essay reviews and
-            strategy calls.
-          </li>
-          <li>
-            <b>Content:</b> Turn broad, stressful topics like essays, campus life and applying to selective schools into short reels
-            with one clear takeaway each.
-          </li>
-          <li>
-            <b>Production:</b> Script, film, edit and caption each video, from the opening hook that stops the scroll to the final
-            cut.
-          </li>
-          <li>
-            <b>Brand:</b> Present the company on camera in a voice that fits its mentorship focus, speaking to students as someone
-            who has recently been through the process.
-          </li>
-          <li>
-            <b>Publishing:</b> Deliver a steady stream of platform-ready videos for Instagram, with dozens shown below.
-          </li>
-        </ul>
         <div className="plain-row mt-4">
           {reels.map((reel) => (
             <div key={reel.id} className="video-frame video-frame-full">
@@ -821,40 +680,6 @@ export default function MediaSection() {
       </Entry>
 
       <Entry title="Leading Owls Podcast" role="Podcast Host">
-        <p>
-          I host the leadership podcast of the{" "}
-          <a href="https://doerr.rice.edu" target="_blank" rel="noopener noreferrer">
-            Doerr Institute for New Leaders
-          </a>{" "}
-          at Rice University, with new episodes on Tuesdays on Spotify, Apple Podcasts, YouTube and Amazon Music.
-        </p>
-        <ul className="list-disc pl-6">
-          <li>
-            <b>The institute:</b> Established in 2015 with a gift from alumni Ann and John Doerr, it develops Rice students as leaders
-            through coaching, training and evidence-based programs that are open to every student.
-          </li>
-          <li>
-            <b>How content supports it:</b> The show turns that mission into stories students can use. Hearing peers describe their
-            wins and setbacks makes leadership feel attainable, especially for those who do not yet see themselves as
-            leaders, and introduces them to the institute.
-          </li>
-          <li>
-            <b>Hosting:</b> Lead long-form conversations with students, faculty, alumni and professionals about how they learned to
-            lead, keeping each one focused and natural.
-          </li>
-          <li>
-            <b>Preparation:</b> Research each guest’s background and shape the questions and flow of the episode around the story
-            only they can tell.
-          </li>
-          <li>
-            <b>Storytelling:</b> Draw out specific lessons, from leading a first O-Week and avoiding burnout to finding your voice
-            without being loud and moving into venture capital.
-          </li>
-          <li>
-            <b>Collaboration:</b> Represent the Doerr Institute, coordinating with guests and putting people at ease before and
-            during recording.
-          </li>
-        </ul>
         <div className="mt-4">
           <PodcastEpisodes />
         </div>

@@ -4,159 +4,11 @@ import { Entry } from "@/components/Plain";
 import PianoYoutubeSection from "@/components/PianoYoutubeSection";
 import { testimonials } from "@/data/ugc";
 
+// UILG reels, by likes, highest to lowest (counted December 2026).
 export const reels = [
   {
-    id: "DZXbULchiiD",
-    url: "https://www.instagram.com/reel/DZXbULchiiD/?utm_source=ig_web_copy_link&igsh=NTc4MTIwNjQ2YQ==",
-  },
-  {
-    id: "DZC6SRaOH0W",
-    url: "https://www.instagram.com/reel/DZC6SRaOH0W/?utm_source=ig_web_copy_link&igsh=MzRlODBiNWFlZA==",
-  },
-  {
-    id: "DZhuaYohTYX",
-    url: "https://www.instagram.com/reel/DZhuaYohTYX/?utm_source=ig_web_copy_link&igsh=MzRlODBiNWFlZA==",
-  },
-  {
-    id: "DZpc0pdhI6-",
-    url: "https://www.instagram.com/reel/DZpc0pdhI6-/?utm_source=ig_web_copy_link&igsh=MzRlODBiNWFlZA==",
-  },
-  {
-    id: "DZydoCkhFAB",
-    url: "https://www.instagram.com/reel/DZydoCkhFAB/?utm_source=ig_web_copy_link&igsh=MzRlODBiNWFlZA==",
-  },
-  {
-    id: "DZ45p9tBWSY",
-    url: "https://www.instagram.com/reel/DZ45p9tBWSY/?utm_source=ig_web_copy_link&igsh=MzRlODBiNWFlZA==",
-  },
-  {
-    id: "DaAoBpth0zw",
-    url: "https://www.instagram.com/reel/DaAoBpth0zw/?utm_source=ig_web_copy_link&igsh=MzRlODBiNWFlZA==",
-  },
-  {
-    id: "DaIWYh2hM1F",
-    url: "https://www.instagram.com/reel/DaIWYh2hM1F/?utm_source=ig_web_copy_link&igsh=MzRlODBiNWFlZA==",
-  },
-  {
-    id: "DaQEytkhsxW",
-    url: "https://www.instagram.com/reel/DaQEytkhsxW/?utm_source=ig_web_copy_link&igsh=MzRlODBiNWFlZA==",
-  },
-  {
-    id: "DaXzNHZh09g",
-    url: "https://www.instagram.com/reel/DaXzNHZh09g/?utm_source=ig_web_copy_link&igsh=MzRlODBiNWFlZA==",
-  },
-  {
-    id: "DafhgE1hDsn",
-    url: "https://www.instagram.com/reel/DafhgE1hDsn/?utm_source=ig_web_copy_link&igsh=MzRlODBiNWFlZA==",
-  },
-  {
-    id: "DanP36-BMzC",
-    url: "https://www.instagram.com/reel/DanP36-BMzC/?utm_source=ig_web_copy_link&igsh=MzRlODBiNWFlZA==",
-  },
-  {
-    id: "Dau-RKNB_9s",
-    url: "https://www.instagram.com/reel/Dau-RKNB_9s/?utm_source=ig_web_copy_link&igsh=MzRlODBiNWFlZA==",
-  },
-  {
-    id: "Da2so9xSr5O",
-    url: "https://www.instagram.com/reel/Da2so9xSr5O/?utm_source=ig_web_copy_link&igsh=MzRlODBiNWFlZA==",
-  },
-  {
-    id: "Da-bC1XhVZo",
-    url: "https://www.instagram.com/reel/Da-bC1XhVZo/?utm_source=ig_web_copy_link&igsh=MzRlODBiNWFlZA==",
-  },
-  {
-    id: "DbGJgFChmai",
-    url: "https://www.instagram.com/reel/DbGJgFChmai/?utm_source=ig_web_copy_link&igsh=MzRlODBiNWFlZA==",
-  },
-  {
-    id: "DbN330BBsOM",
-    url: "https://www.instagram.com/reel/DbN330BBsOM/?utm_source=ig_web_copy_link&igsh=MzRlODBiNWFlZA==",
-  },
-  {
-    id: "DbVmPGshtMJ",
-    url: "https://www.instagram.com/reel/DbVmPGshtMJ/?utm_source=ig_web_copy_link&igsh=MzRlODBiNWFlZA==",
-  },
-  {
-    id: "DbZmPq_AdI9",
-    url: "https://www.instagram.com/reel/DbZmPq_AdI9/?utm_source=ig_web_copy_link&igsh=MzRlODBiNWFlZA==",
-  },
-  {
-    id: "DbdUlxJhWOM",
-    url: "https://www.instagram.com/reel/DbdUlxJhWOM/?utm_source=ig_web_copy_link&igsh=MzRlODBiNWFlZA==",
-  },
-  {
-    id: "Dbj1NcLhYH8",
-    url: "https://www.instagram.com/reel/Dbj1NcLhYH8/?utm_source=ig_web_copy_link&igsh=MzRlODBiNWFlZA=",
-  },
-  {
-    id: "DbnnxHrBoDm",
-    url: "https://www.instagram.com/reel/DbnnxHrBoDm/?utm_source=ig_web_copy_link&igsh=MzRlODBiNWFlZA==",
-  },
-  {
-    id: "DbuKy60A-57",
-    url: "https://www.instagram.com/reel/DbuKy60A-57/?utm_source=ig_web_copy_link&igsh=MzRlODBiNWFlZA==",
-  },
-  {
-    id: "DbwvpOuAO5k",
-    url: "https://www.instagram.com/reel/DbwvpOuAO5k/?utm_source=ig_web_copy_link&igsh=MzRlODBiNWFlZA==",
-  },
-  {
-    id: "Db156qsA-BG",
-    url: "https://www.instagram.com/reel/Db156qsA-BG/?utm_source=ig_web_copy_link&igsh=MzRlODBiNWFlZA==",
-  },
-  {
-    id: "Db5pWilhBR6",
-    url: "https://www.instagram.com/reel/Db5pWilhBR6/?utm_source=ig_web_copy_link&igsh=MzRlODBiNWFlZA==",
-  },
-  {
-    id: "Db9pgYMAhDu",
-    url: "https://www.instagram.com/reel/Db9pgYMAhDu/?utm_source=ig_web_copy_link&igsh=NTc4MTIwNjQ2YQ==",
-  },
-  {
-    id: "DcAMlX_gaZc",
-    url: "https://www.instagram.com/reel/DcAMlX_gaZc/?utm_source=ig_web_copy_link&igsh=MzRlODBiNWFlZA==&igsi=MzRlODBiNWFlZA==",
-  },
-  {
-    id: "DcBXvfVyHjY",
-    url: "https://www.instagram.com/reel/DcBXvfVyHjY/?utm_source=ig_web_copy_link&igsh=MzRlODBiNWFlZA==&igsi=MzRlODBiNWFlZA==",
-  },
-  {
-    id: "DcJGLHzhvzG",
-    url: "https://www.instagram.com/reel/DcJGLHzhvzG/?utm_source=ig_web_copy_link&igsh=MzRlODBiNWFlZA==&igsi=MzRlODBiNWFlZA==",
-  },
-  {
-    id: "DcNG_wfAMX5",
-    url: "https://www.instagram.com/reel/DcNG_wfAMX5/?utm_source=ig_web_copy_link&igsh=MzRlODBiNWFlZA==&igsi=MzRlODBiNWFlZA==",
-  },
-  {
-    id: "DcPo0YbR3nf",
-    url: "https://www.instagram.com/reel/DcPo0YbR3nf/?utm_source=ig_web_copy_link&igsh=NTc4MTIwNjQ2YQ==&igsi=NTc4MTIwNjQ2YQ==",
-  },
-  {
-    id: "DcQ0eRfBICZ",
-    url: "https://www.instagram.com/reel/DcQ0eRfBICZ/?utm_source=ig_web_copy_link&igsh=NTc4MTIwNjQ2YQ==&igsi=NTc4MTIwNjQ2YQ==",
-  },
-  {
-    id: "DcUvX0PgyCb",
-    url: "https://www.instagram.com/reel/DcUvX0PgyCb/?utm_source=ig_web_copy_link",
-  },
-  {
-    id: "DcUFRSko7IL",
-    type: "p",
-    url: "https://www.instagram.com/p/DcUFRSko7IL/?utm_source=ig_web_copy_link&igsi=MzRlODBiNWFlZA==",
-  },
-  {
-    id: "DcYi7kmBmhO",
-    url: "https://www.instagram.com/reel/DcYi7kmBmhO/?utm_source=ig_web_copy_link&igsi=MzRlODBiNWFlZA==",
-  },
-  {
-    id: "DcZ5OxCgqWk",
-    url: "https://www.instagram.com/reel/DcZ5OxCgqWk/?utm_source=ig_web_copy_link&igsi=MzRlODBiNWFlZA==",
-  },
-  {
-    id: "DcfCktygNij",
-    url: "https://www.instagram.com/reel/DcfCktygNij/?utm_source=ig_web_copy_link&igsi=MzRlODBiNWFlZA==",
+    id: "DeZSn4Vh-_J",
+    url: "https://www.instagram.com/reel/DeZSn4Vh-_J/?utm_source=ig_web_copy_link&psln=MzRlODBiNWFlZA==&srtk=MzRlODBiNWFlZA==",
   },
   {
     id: "DcgRUvQSEbB",
@@ -167,152 +19,301 @@ export const reels = [
     url: "https://www.instagram.com/reel/Dchs8SPAWYk/?utm_source=ig_web_copy_link&igsi=MzRlODBiNWFlZA==",
   },
   {
-    id: "Dcm4J3LgF9J",
-    url: "https://www.instagram.com/reel/Dcm4J3LgF9J/?utm_source=ig_web_copy_link&igsi=MzRlODBiNWFlZA==",
-  },
-  {
-    id: "DcpaltrADSZ",
-    url: "https://www.instagram.com/reel/DcpaltrADSZ/?utm_source=ig_web_copy_link&igsi=MzRlODBiNWFlZA==",
-  },
-  {
     id: "DcqkfinBthc",
     url: "https://www.instagram.com/reel/DcqkfinBthc/?utm_source=ig_web_copy_link&igsi=MzRlODBiNWFlZA==",
-  },
-  {
-    id: "DcxKbo9gVvx",
-    url: "https://www.instagram.com/reel/DcxKbo9gVvx/?utm_source=ig_web_copy_link&igsi=MzRlODBiNWFlZA==",
-  },
-  {
-    id: "DcyS3siBeeb",
-    url: "https://www.instagram.com/reel/DcyS3siBeeb/?utm_source=ig_web_copy_link&igsi=MzRlODBiNWFlZA==",
   },
   {
     id: "Dc2MyW4RB6h",
     url: "https://www.instagram.com/reel/Dc2MyW4RB6h/?utm_source=ig_web_copy_link&stkn=MzRlODBiNWFlZA==",
   },
   {
-    id: "Dc8l_4ahiLF",
-    url: "https://www.instagram.com/reel/Dc8l_4ahiLF/?utm_source=ig_web_copy_link&stkn=MzRlODBiNWFlZA==",
+    id: "Dfn7zmrBicn",
+    url: "https://www.instagram.com/reel/Dfn7zmrBicn/?utm_source=ig_web_copy_link&mdxt=MzRlODBiNWFlZA==&srtk=MzRlODBiNWFlZA==",
   },
   {
-    id: "Dc-CZkVAO5Q",
-    url: "https://www.instagram.com/reel/Dc-CZkVAO5Q/?utm_source=ig_web_copy_link&stkn=MzRlODBiNWFlZA==",
-  },
-  {
-    id: "DdDF5URAhYj",
-    url: "https://www.instagram.com/reel/DdDF5URAhYj/?utm_source=ig_web_copy_link&stkn=MzRlODBiNWFlZA==",
-  },
-  {
-    id: "DdFm2kkBylZ",
-    url: "https://www.instagram.com/reel/DdFm2kkBylZ/?utm_source=ig_web_copy_link&stkn=MzRlODBiNWFlZA==",
-  },
-  {
-    id: "DdF0HmjAeo6",
-    url: "https://www.instagram.com/reel/DdF0HmjAeo6/?utm_source=ig_web_copy_link&stkn=MzRlODBiNWFlZA==",
-  },
-  {
-    id: "DdMCyn_hqMQ",
-    url: "https://www.instagram.com/reel/DdMCyn_hqMQ/?utm_source=ig_web_copy_link&stkn=MzRlODBiNWFlZA==",
-  },
-  {
-    id: "DdY6xhqh50t",
-    url: "https://www.instagram.com/reel/DdY6xhqh50t/?utm_source=ig_web_copy_link&stkn=MzRlODBiNWFlZA==",
-  },
-  {
-    id: "DdgpIabBQ1v",
-    url: "https://www.instagram.com/reel/DdgpIabBQ1v/?utm_source=ig_web_copy_link&stkn=MzRlODBiNWFlZA==",
-  },
-  {
-    id: "DdoXh2Vh0nN",
-    url: "https://www.instagram.com/reel/DdoXh2Vh0nN/?utm_source=ig_web_copy_link&stkn=MzRlODBiNWFlZA==",
-  },
-  {
-    id: "DdwF-9RhfXm",
-    url: "https://www.instagram.com/reel/DdwF-9RhfXm/?utm_source=ig_web_copy_link&stkn=MzRlODBiNWFlZA==",
-  },
-  {
-    id: "Dd30Q13hMaX",
-    url: "https://www.instagram.com/reel/Dd30Q13hMaX/?utm_source=ig_web_copy_link&stkn=MzRlODBiNWFlZA==",
-  },
-  {
-    id: "DeJ109ohQV2",
-    url: "https://www.instagram.com/reel/DeJ109ohQV2/?utm_source=ig_web_copy_link&rpxt=MzRlODBiNWFlZA==&srtk=MzRlODBiNWFlZA==",
-  },
-  {
-    id: "DeZSn4Vh-_J",
-    url: "https://www.instagram.com/reel/DeZSn4Vh-_J/?utm_source=ig_web_copy_link&psln=MzRlODBiNWFlZA==&srtk=MzRlODBiNWFlZA==",
-  },
-  {
-    id: "Def10GyAtYE",
-    url: "https://www.instagram.com/reel/Def10GyAtYE/?utm_source=ig_web_copy_link&mdxt=MzRlODBiNWFlZA==&srtk=MzRlODBiNWFlZA==",
-  },
-  {
-    id: "DenqzG-gmQa",
-    url: "https://www.instagram.com/reel/DenqzG-gmQa/?utm_source=ig_web_copy_link&obrf=MzRlODBiNWFlZA==&srtk=MzRlODBiNWFlZA==",
-  },
-  {
-    id: "Deovbs_BMdW",
-    url: "https://www.instagram.com/reel/Deovbs_BMdW/?utm_source=ig_web_copy_link&srtk=MzRlODBiNWFlZA==",
-  },
-  {
-    id: "DeqKErhAWpR",
-    url: "https://www.instagram.com/reel/DeqKErhAWpR/?utm_source=ig_web_copy_link&exln=MzRlODBiNWFlZA==&srtk=MzRlODBiNWFlZA==",
-  },
-  {
-    id: "De0Zck1xtqO",
-    url: "https://www.instagram.com/reel/De0Zck1xtqO/?utm_source=ig_web_copy_link&srtk=MzRlODBiNWFlZA==",
-  },
-  {
-    id: "Dewdw_EB2Lf",
-    url: "https://www.instagram.com/reel/Dewdw_EB2Lf/?utm_source=ig_web_copy_link&xtok=MzRlODBiNWFlZA==&srtk=MzRlODBiNWFlZA==",
-  },
-  {
-    id: "De2-hCexGTd",
-    url: "https://www.instagram.com/reel/De2-hCexGTd/?utm_source=ig_web_copy_link&cplk=MzRlODBiNWFlZA==&srtk=MzRlODBiNWFlZA==",
-  },
-  {
-    id: "De5pFuMxgEH",
-    url: "https://www.instagram.com/reel/De5pFuMxgEH/?utm_source=ig_web_copy_link&vrfl=MzRlODBiNWFlZA==&srtk=MzRlODBiNWFlZA==",
-  },
-  {
-    id: "De9VyXyhq8f",
-    url: "https://www.instagram.com/reel/De9VyXyhq8f/?utm_source=ig_web_copy_link&dlrf=MzRlODBiNWFlZA==&srtk=MzRlODBiNWFlZA==",
+    id: "Dbj1NcLhYH8",
+    url: "https://www.instagram.com/reel/Dbj1NcLhYH8/?utm_source=ig_web_copy_link&igsh=MzRlODBiNWFlZA=",
   },
   {
     id: "De-oKrrhH8o",
     url: "https://www.instagram.com/reel/De-oKrrhH8o/?utm_source=ig_web_copy_link&rpxt=MzRlODBiNWFlZA==&srtk=MzRlODBiNWFlZA==",
   },
   {
-    id: "DfHpAQkBDRg",
-    url: "https://www.instagram.com/reel/DfHpAQkBDRg/?utm_source=ig_web_copy_link&psln=MzRlODBiNWFlZA==&srtk=MzRlODBiNWFlZA==",
+    id: "DZXbULchiiD",
+    url: "https://www.instagram.com/reel/DZXbULchiiD/?utm_source=ig_web_copy_link&igsh=NTc4MTIwNjQ2YQ==",
   },
   {
-    id: "DfR8GaShGDs",
-    url: "https://www.instagram.com/reel/DfR8GaShGDs/?utm_source=ig_web_copy_link&obrf=MzRlODBiNWFlZA==&srtk=MzRlODBiNWFlZA==",
+    id: "DbGJgFChmai",
+    url: "https://www.instagram.com/reel/DbGJgFChmai/?utm_source=ig_web_copy_link&igsh=MzRlODBiNWFlZA==",
   },
   {
-    id: "DfcPSv_heGD",
-    url: "https://www.instagram.com/reel/DfcPSv_heGD/?utm_source=ig_web_copy_link&cplk=MzRlODBiNWFlZA==&srtk=MzRlODBiNWFlZA==",
+    id: "DcUFRSko7IL",
+    type: "p",
+    url: "https://www.instagram.com/p/DcUFRSko7IL/?utm_source=ig_web_copy_link&igsi=MzRlODBiNWFlZA==",
   },
   {
-    id: "Dfn7zmrBicn",
-    url: "https://www.instagram.com/reel/Dfn7zmrBicn/?utm_source=ig_web_copy_link&mdxt=MzRlODBiNWFlZA==&srtk=MzRlODBiNWFlZA==",
+    id: "Def10GyAtYE",
+    url: "https://www.instagram.com/reel/Def10GyAtYE/?utm_source=ig_web_copy_link&mdxt=MzRlODBiNWFlZA==&srtk=MzRlODBiNWFlZA==",
+  },
+  {
+    id: "De9VyXyhq8f",
+    url: "https://www.instagram.com/reel/De9VyXyhq8f/?utm_source=ig_web_copy_link&dlrf=MzRlODBiNWFlZA==&srtk=MzRlODBiNWFlZA==",
+  },
+  {
+    id: "DZC6SRaOH0W",
+    url: "https://www.instagram.com/reel/DZC6SRaOH0W/?utm_source=ig_web_copy_link&igsh=MzRlODBiNWFlZA==",
+  },
+  {
+    id: "DaIWYh2hM1F",
+    url: "https://www.instagram.com/reel/DaIWYh2hM1F/?utm_source=ig_web_copy_link&igsh=MzRlODBiNWFlZA==",
+  },
+  {
+    id: "De0Zck1xtqO",
+    url: "https://www.instagram.com/reel/De0Zck1xtqO/?utm_source=ig_web_copy_link&srtk=MzRlODBiNWFlZA==",
+  },
+  {
+    id: "DbZmPq_AdI9",
+    url: "https://www.instagram.com/reel/DbZmPq_AdI9/?utm_source=ig_web_copy_link&igsh=MzRlODBiNWFlZA==",
+  },
+  {
+    id: "Dau-RKNB_9s",
+    url: "https://www.instagram.com/reel/Dau-RKNB_9s/?utm_source=ig_web_copy_link&igsh=MzRlODBiNWFlZA==",
+  },
+  {
+    id: "DcQ0eRfBICZ",
+    url: "https://www.instagram.com/reel/DcQ0eRfBICZ/?utm_source=ig_web_copy_link&igsh=NTc4MTIwNjQ2YQ==&igsi=NTc4MTIwNjQ2YQ==",
+  },
+  {
+    id: "DdDF5URAhYj",
+    url: "https://www.instagram.com/reel/DdDF5URAhYj/?utm_source=ig_web_copy_link&stkn=MzRlODBiNWFlZA==",
+  },
+  {
+    id: "DenqzG-gmQa",
+    url: "https://www.instagram.com/reel/DenqzG-gmQa/?utm_source=ig_web_copy_link&obrf=MzRlODBiNWFlZA==&srtk=MzRlODBiNWFlZA==",
+  },
+  {
+    id: "Da2so9xSr5O",
+    url: "https://www.instagram.com/reel/Da2so9xSr5O/?utm_source=ig_web_copy_link&igsh=MzRlODBiNWFlZA==",
+  },
+  {
+    id: "DcUvX0PgyCb",
+    url: "https://www.instagram.com/reel/DcUvX0PgyCb/?utm_source=ig_web_copy_link",
+  },
+  {
+    id: "DdFm2kkBylZ",
+    url: "https://www.instagram.com/reel/DdFm2kkBylZ/?utm_source=ig_web_copy_link&stkn=MzRlODBiNWFlZA==",
+  },
+  {
+    id: "DaQEytkhsxW",
+    url: "https://www.instagram.com/reel/DaQEytkhsxW/?utm_source=ig_web_copy_link&igsh=MzRlODBiNWFlZA==",
   },
   {
     id: "Df2GJh-BvQs",
     url: "https://www.instagram.com/reel/Df2GJh-BvQs/?utm_source=ig_web_copy_link&bqrl=MzRlODBiNWFlZA==&avpt=MzRlODBiNWFlZA==",
   },
   {
+    id: "DcyS3siBeeb",
+    url: "https://www.instagram.com/reel/DcyS3siBeeb/?utm_source=ig_web_copy_link&igsi=MzRlODBiNWFlZA==",
+  },
+  {
+    id: "Dd30Q13hMaX",
+    url: "https://www.instagram.com/reel/Dd30Q13hMaX/?utm_source=ig_web_copy_link&stkn=MzRlODBiNWFlZA==",
+  },
+  {
+    id: "DcpaltrADSZ",
+    url: "https://www.instagram.com/reel/DcpaltrADSZ/?utm_source=ig_web_copy_link&igsi=MzRlODBiNWFlZA==",
+  },
+  {
+    id: "DdY6xhqh50t",
+    url: "https://www.instagram.com/reel/DdY6xhqh50t/?utm_source=ig_web_copy_link&stkn=MzRlODBiNWFlZA==",
+  },
+  {
+    id: "DeJ109ohQV2",
+    url: "https://www.instagram.com/reel/DeJ109ohQV2/?utm_source=ig_web_copy_link&rpxt=MzRlODBiNWFlZA==&srtk=MzRlODBiNWFlZA==",
+  },
+  {
     id: "DgC-EQ6h0_M",
     url: "https://www.instagram.com/reel/DgC-EQ6h0_M/?utm_source=ig_web_copy_link&cnvx=MzRlODBiNWFlZA==&avpt=MzRlODBiNWFlZA==",
+  },
+  {
+    id: "DafhgE1hDsn",
+    url: "https://www.instagram.com/reel/DafhgE1hDsn/?utm_source=ig_web_copy_link&igsh=MzRlODBiNWFlZA==",
+  },
+  {
+    id: "DdoXh2Vh0nN",
+    url: "https://www.instagram.com/reel/DdoXh2Vh0nN/?utm_source=ig_web_copy_link&stkn=MzRlODBiNWFlZA==",
+  },
+  {
+    id: "De2-hCexGTd",
+    url: "https://www.instagram.com/reel/De2-hCexGTd/?utm_source=ig_web_copy_link&cplk=MzRlODBiNWFlZA==&srtk=MzRlODBiNWFlZA==",
+  },
+  {
+    id: "DcNG_wfAMX5",
+    url: "https://www.instagram.com/reel/DcNG_wfAMX5/?utm_source=ig_web_copy_link&igsh=MzRlODBiNWFlZA==&igsi=MzRlODBiNWFlZA==",
+  },
+  {
+    id: "Dewdw_EB2Lf",
+    url: "https://www.instagram.com/reel/Dewdw_EB2Lf/?utm_source=ig_web_copy_link&xtok=MzRlODBiNWFlZA==&srtk=MzRlODBiNWFlZA==",
+  },
+  {
+    id: "Dcm4J3LgF9J",
+    url: "https://www.instagram.com/reel/Dcm4J3LgF9J/?utm_source=ig_web_copy_link&igsi=MzRlODBiNWFlZA==",
+  },
+  {
+    id: "DaAoBpth0zw",
+    url: "https://www.instagram.com/reel/DaAoBpth0zw/?utm_source=ig_web_copy_link&igsh=MzRlODBiNWFlZA==",
+  },
+  {
+    id: "DgpmE_5hOnS",
+    url: "https://www.instagram.com/reel/DgpmE_5hOnS/?utm_source=ig_web_copy_link&avpt=MzRlODBiNWFlZA==",
+  },
+  {
+    id: "Dc-CZkVAO5Q",
+    url: "https://www.instagram.com/reel/Dc-CZkVAO5Q/?utm_source=ig_web_copy_link&stkn=MzRlODBiNWFlZA==",
+  },
+  {
+    id: "DbN330BBsOM",
+    url: "https://www.instagram.com/reel/DbN330BBsOM/?utm_source=ig_web_copy_link&igsh=MzRlODBiNWFlZA==",
+  },
+  {
+    id: "Db156qsA-BG",
+    url: "https://www.instagram.com/reel/Db156qsA-BG/?utm_source=ig_web_copy_link&igsh=MzRlODBiNWFlZA==",
+  },
+  {
+    id: "DdMCyn_hqMQ",
+    url: "https://www.instagram.com/reel/DdMCyn_hqMQ/?utm_source=ig_web_copy_link&stkn=MzRlODBiNWFlZA==",
+  },
+  {
+    id: "DZpc0pdhI6-",
+    url: "https://www.instagram.com/reel/DZpc0pdhI6-/?utm_source=ig_web_copy_link&igsh=MzRlODBiNWFlZA==",
+  },
+  {
+    id: "DanP36-BMzC",
+    url: "https://www.instagram.com/reel/DanP36-BMzC/?utm_source=ig_web_copy_link&igsh=MzRlODBiNWFlZA==",
+  },
+  {
+    id: "DdF0HmjAeo6",
+    url: "https://www.instagram.com/reel/DdF0HmjAeo6/?utm_source=ig_web_copy_link&stkn=MzRlODBiNWFlZA==",
+  },
+  {
+    id: "Da-bC1XhVZo",
+    url: "https://www.instagram.com/reel/Da-bC1XhVZo/?utm_source=ig_web_copy_link&igsh=MzRlODBiNWFlZA==",
+  },
+  {
+    id: "DdgpIabBQ1v",
+    url: "https://www.instagram.com/reel/DdgpIabBQ1v/?utm_source=ig_web_copy_link&stkn=MzRlODBiNWFlZA==",
+  },
+  {
+    id: "DZhuaYohTYX",
+    url: "https://www.instagram.com/reel/DZhuaYohTYX/?utm_source=ig_web_copy_link&igsh=MzRlODBiNWFlZA==",
+  },
+  {
+    id: "DaXzNHZh09g",
+    url: "https://www.instagram.com/reel/DaXzNHZh09g/?utm_source=ig_web_copy_link&igsh=MzRlODBiNWFlZA==",
+  },
+  {
+    id: "Db9pgYMAhDu",
+    url: "https://www.instagram.com/reel/Db9pgYMAhDu/?utm_source=ig_web_copy_link&igsh=NTc4MTIwNjQ2YQ==",
+  },
+  {
+    id: "DcYi7kmBmhO",
+    url: "https://www.instagram.com/reel/DcYi7kmBmhO/?utm_source=ig_web_copy_link&igsi=MzRlODBiNWFlZA==",
+  },
+  {
+    id: "DbnnxHrBoDm",
+    url: "https://www.instagram.com/reel/DbnnxHrBoDm/?utm_source=ig_web_copy_link&igsh=MzRlODBiNWFlZA==",
+  },
+  {
+    id: "DbwvpOuAO5k",
+    url: "https://www.instagram.com/reel/DbwvpOuAO5k/?utm_source=ig_web_copy_link&igsh=MzRlODBiNWFlZA==",
+  },
+  {
+    id: "DcJGLHzhvzG",
+    url: "https://www.instagram.com/reel/DcJGLHzhvzG/?utm_source=ig_web_copy_link&igsh=MzRlODBiNWFlZA==&igsi=MzRlODBiNWFlZA==",
+  },
+  {
+    id: "DcfCktygNij",
+    url: "https://www.instagram.com/reel/DcfCktygNij/?utm_source=ig_web_copy_link&igsi=MzRlODBiNWFlZA==",
+  },
+  {
+    id: "Deovbs_BMdW",
+    url: "https://www.instagram.com/reel/Deovbs_BMdW/?utm_source=ig_web_copy_link&srtk=MzRlODBiNWFlZA==",
+  },
+  {
+    id: "DbVmPGshtMJ",
+    url: "https://www.instagram.com/reel/DbVmPGshtMJ/?utm_source=ig_web_copy_link&igsh=MzRlODBiNWFlZA==",
+  },
+  {
+    id: "DfcPSv_heGD",
+    url: "https://www.instagram.com/reel/DfcPSv_heGD/?utm_source=ig_web_copy_link&cplk=MzRlODBiNWFlZA==&srtk=MzRlODBiNWFlZA==",
+  },
+  {
+    id: "DZydoCkhFAB",
+    url: "https://www.instagram.com/reel/DZydoCkhFAB/?utm_source=ig_web_copy_link&igsh=MzRlODBiNWFlZA==",
+  },
+  {
+    id: "Dc8l_4ahiLF",
+    url: "https://www.instagram.com/reel/Dc8l_4ahiLF/?utm_source=ig_web_copy_link&stkn=MzRlODBiNWFlZA==",
+  },
+  {
+    id: "DZ45p9tBWSY",
+    url: "https://www.instagram.com/reel/DZ45p9tBWSY/?utm_source=ig_web_copy_link&igsh=MzRlODBiNWFlZA==",
+  },
+  {
+    id: "DeqKErhAWpR",
+    url: "https://www.instagram.com/reel/DeqKErhAWpR/?utm_source=ig_web_copy_link&exln=MzRlODBiNWFlZA==&srtk=MzRlODBiNWFlZA==",
+  },
+  {
+    id: "DcBXvfVyHjY",
+    url: "https://www.instagram.com/reel/DcBXvfVyHjY/?utm_source=ig_web_copy_link&igsh=MzRlODBiNWFlZA==&igsi=MzRlODBiNWFlZA==",
+  },
+  {
+    id: "De5pFuMxgEH",
+    url: "https://www.instagram.com/reel/De5pFuMxgEH/?utm_source=ig_web_copy_link&vrfl=MzRlODBiNWFlZA==&srtk=MzRlODBiNWFlZA==",
+  },
+  {
+    id: "DcPo0YbR3nf",
+    url: "https://www.instagram.com/reel/DcPo0YbR3nf/?utm_source=ig_web_copy_link&igsh=NTc4MTIwNjQ2YQ==&igsi=NTc4MTIwNjQ2YQ==",
+  },
+  {
+    id: "DbdUlxJhWOM",
+    url: "https://www.instagram.com/reel/DbdUlxJhWOM/?utm_source=ig_web_copy_link&igsh=MzRlODBiNWFlZA==",
+  },
+  {
+    id: "DcxKbo9gVvx",
+    url: "https://www.instagram.com/reel/DcxKbo9gVvx/?utm_source=ig_web_copy_link&igsi=MzRlODBiNWFlZA==",
+  },
+  {
+    id: "DdwF-9RhfXm",
+    url: "https://www.instagram.com/reel/DdwF-9RhfXm/?utm_source=ig_web_copy_link&stkn=MzRlODBiNWFlZA==",
+  },
+  {
+    id: "DcZ5OxCgqWk",
+    url: "https://www.instagram.com/reel/DcZ5OxCgqWk/?utm_source=ig_web_copy_link&igsi=MzRlODBiNWFlZA==",
+  },
+  {
+    id: "Db5pWilhBR6",
+    url: "https://www.instagram.com/reel/Db5pWilhBR6/?utm_source=ig_web_copy_link&igsh=MzRlODBiNWFlZA==",
+  },
+  {
+    id: "DfR8GaShGDs",
+    url: "https://www.instagram.com/reel/DfR8GaShGDs/?utm_source=ig_web_copy_link&obrf=MzRlODBiNWFlZA==&srtk=MzRlODBiNWFlZA==",
+  },
+  {
+    id: "DfHpAQkBDRg",
+    url: "https://www.instagram.com/reel/DfHpAQkBDRg/?utm_source=ig_web_copy_link&psln=MzRlODBiNWFlZA==&srtk=MzRlODBiNWFlZA==",
+  },
+  {
+    id: "DbuKy60A-57",
+    url: "https://www.instagram.com/reel/DbuKy60A-57/?utm_source=ig_web_copy_link&igsh=MzRlODBiNWFlZA==",
   },
   {
     id: "DgNRVZAhyO1",
     url: "https://www.instagram.com/reel/DgNRVZAhyO1/?utm_source=ig_web_copy_link&jplx=MzRlODBiNWFlZA==&avpt=MzRlODBiNWFlZA==",
   },
   {
-    id: "DgpmE_5hOnS",
-    url: "https://www.instagram.com/reel/DgpmE_5hOnS/?utm_source=ig_web_copy_link&avpt=MzRlODBiNWFlZA==",
+    id: "DcAMlX_gaZc",
+    url: "https://www.instagram.com/reel/DcAMlX_gaZc/?utm_source=ig_web_copy_link&igsh=MzRlODBiNWFlZA==&igsi=MzRlODBiNWFlZA==",
   },
 ];
 
@@ -625,21 +626,21 @@ function Popout({ id, title, children }: { id: string; title: string; children: 
   );
 }
 
-// Reel IDs, in the order the profile shows them. Paste the ID from instagram.com/reel/<id>.
+// Reel IDs: the startup sale first, then by likes, highest to lowest (counted December 2026).
 const instagramReels = [
   "DRdc6SXD8Sr",
-  "Dgiah9MB11j",
-  "DgeM1qqByGo",
-  "DgVeUgFhinV",
-  "DgGhVY4BMIu",
-  "Dc83ZgatGgJ",
-  "Dcr-LGDBLTo",
-  "DcnEIpgsMON",
-  "DcW9vDoIDUB",
+  "DT_RnS5gcZP",
   "DcG-wgjIGLG",
   "DcEMm31IPjM",
+  "DgeM1qqByGo",
+  "DgVeUgFhinV",
+  "DcW9vDoIDUB",
+  "Dcr-LGDBLTo",
+  "Dgiah9MB11j",
+  "DcnEIpgsMON",
   "DcCmZeDoh_T",
-  "DT_RnS5gcZP",
+  "Dc83ZgatGgJ",
+  "DgGhVY4BMIu",
 ];
 
 // One sideways-scrolling row: the four profile cards in a 2x2 block, then the Instagram reels.

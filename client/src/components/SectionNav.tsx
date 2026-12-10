@@ -1,18 +1,30 @@
 import { Fragment } from "react";
 import { Link, useLocation } from "wouter";
-import { Github, Instagram, Linkedin } from "lucide-react";
+import { Instagram, Linkedin } from "lucide-react";
 
 export const sections = [
   { path: "/", label: "home" },
   { path: "/resume", label: "resume" },
-  { path: "/engineering", label: "engineering" },
   { path: "/media", label: "media" },
+  { path: "/projects", label: "projects" },
   { path: "/communities", label: "communities" },
 ];
 
+// Lucide has no X logo (only the old bird), so draw it.
+function XLogo({ className }: { className?: string }) {
+  return (
+    <svg viewBox="0 0 24 24" className={className} aria-hidden>
+      <path
+        fill="currentColor"
+        d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z"
+      />
+    </svg>
+  );
+}
+
 const socials = [
   { label: "LinkedIn", href: "https://www.linkedin.com/in/lana-yepifanova/", Icon: Linkedin },
-  { label: "GitHub", href: "https://github.com/lanayepifanova", Icon: Github },
+  { label: "X", href: "https://x.com/lana_yaps", Icon: XLogo },
   { label: "Instagram", href: "https://www.instagram.com/lana_yaps/", Icon: Instagram },
 ];
 

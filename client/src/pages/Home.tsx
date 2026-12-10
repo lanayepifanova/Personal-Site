@@ -6,7 +6,7 @@ import EngineeringProjectsSection from "./EngineeringProjects";
 import MediaSection from "./Media";
 import CommunitiesSection from "./Communities";
 
-const tabIds = ["resume", "engineering", "media", "communities"];
+const tabIds = ["resume", "projects", "media", "communities"];
 
 export default function Home() {
   const [, setLocation] = useLocation();
@@ -77,12 +77,20 @@ export function ResumePage() {
   );
 }
 
-export function EngineeringPage() {
+export function ProjectsPage() {
+  useEffect(() => {
+    // Links like /projects#repairing-the-leak jump to that project.
+    const id = window.location.hash.slice(1);
+    if (!id) return;
+    const frame = requestAnimationFrame(() => document.getElementById(id)?.scrollIntoView());
+    return () => cancelAnimationFrame(frame);
+  }, []);
+
   return (
     <TabPage
-      title="Engineering"
-      path="/engineering"
-      description="Lana Yepifanova's engineering projects."
+      title="Projects"
+      path="/projects"
+      description="Lana Yepifanova's projects."
     >
       <EngineeringProjectsSection />
     </TabPage>

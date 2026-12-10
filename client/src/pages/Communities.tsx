@@ -1,6 +1,6 @@
 import { useEffect, useRef, type ReactNode } from "react";
 import { Entry, PhotoRow } from "@/components/Plain";
-import { useLocation } from "wouter";
+import { Link, useLocation } from "wouter";
 import { atlasLocations, slugifyTravelCity } from "@/data/travelLocations";
 import "maplibre-gl/dist/maplibre-gl.css";
 
@@ -305,15 +305,15 @@ export default function CommunitiesSection() {
     <>
       I participated in Rice University's Center for Civic Leadership Alternative Spring Break program twice. First, it
       was for a project called{" \u201c"}
-      <a href="https://sites.google.com/rice.edu/asbdigitalshowcase/home" target="_blank" rel="noopener noreferrer">
+      <Link href="/projects#bringing-health-home">
         Bringing Health Home: Addressing the Absence of Primary Care in Homeless Communities
-      </a>
+      </Link>
       {",\u201d "}
       partnered with Precinct 2, ReVision, and Lord of the Streets in Houston, and Grace at the Green Light, Unity,
       Catholic Churches, Bridge House, and Ozanam Inn in New Orleans. Second, it was for a project called{" \u201c"}
-      <a href="https://sites.google.com/rice.edu/repairing-the-leak/home" target="_blank" rel="noopener noreferrer">
+      <Link href="/projects#repairing-the-leak">
         Repairing the Leak: Exploring the Link Between Waterway Pollution and Environmental Health
-      </a>
+      </Link>
       {",\u201d "}
       partnered with Texas Environmental Justice Advocacy Services, Sunrise Movement Houston, and Texas Health &amp;
       Environmental Alliance.
@@ -373,25 +373,45 @@ export default function CommunitiesSection() {
         role="Co-Founder and Co-Lead"
       >
         <p>
-          Rice Residency is a selective, founder-led hacker house near Rice University in Houston for students and early-stage founders building software, hardware, and deep-tech startups. We have been{" "}
+          Rice Residency is a selective, founder-led hacker house near Rice University for students and early-stage founders.{" "}
+          Featured in The Thresher twice:{" "}
           <a
             href="https://www.ricethresher.org/article/rice-residency-hacker-house-opens-application-for-first-cohort-20251119"
             target="_blank"
             rel="noopener noreferrer"
           >
-            featured
+            our first cohort applications
           </a>{" "}
-          in The Thresher{" "}
+          and{" "}
           <a
             href="https://ricethresher.org/article/delusion-prevails-inside-houston-hacker-house-20260902"
             target="_blank"
             rel="noopener noreferrer"
           >
-            twice
+            inside the house
           </a>
-          . We've raised 2.5M+ in funding, had 3 residents get into a16z speedrun, 1 resident get into the YC S26 batch,
-          and 7 residents in the Rice Summer Venture Studio.
+          .
         </p>
+        <ul className="list-disc pl-6">
+          <li>
+            <b>My role:</b> I recruit each cohort, review applications and run the house day to day.
+          </li>
+          <li>
+            <b>The house:</b> Founders, engineers, designers and creators, with 17 residents and two house leads in our first cohort (Summer to Fall 2026), and a second cohort starting Summer 2027.
+          </li>
+          <li>
+            <b>Outcomes:</b> 2.5M+ raised by residents, 3 accepted to a16z speedrun, 1 into YC S26 and 7 into the Rice Summer Venture Studio.
+          </li>
+          <li>
+            <b>Accelerator-backed:</b> Magma (YC S26, data), Truli (a16z SR007, supplement regtech) and a stealth startup (a16z SR007, hospital robotics).
+          </li>
+          <li>
+            <b>Acquisitions:</b> Unitbot (sold, property management), Sparkline (sold, fitness studio automation) and BestFit Learning (sale pending, homeschooling).
+          </li>
+          <li>
+            <b>Also building:</b> Vantage (powerlifting vision), Lucero Health (patient resources), Dinoreach (finance recruiting), Sturdy Haven (property management), Lass Fitness (training app) and NotTooSweet (Korean snacks).
+          </li>
+        </ul>
         <LinkedInPostRow posts={riceResidencyPosts} height={668} className="mt-4" />
       </Entry>
 
@@ -404,17 +424,31 @@ export default function CommunitiesSection() {
         role="Cohort Resident"
       >
         <p>
-          I took a gap semester from Rice University to live at the hacker house for Harvard and MIT. This experience changed my life. Alumni and affiliated founders have gone on to raise from top firms including Greylock Partners, Sequoia Capital, General Catalyst, Pear VC, Felicis Ventures, and Z Fellows.
+          I took a gap semester from Rice University to live for four months at the hacker house for Harvard and MIT.
+          This experience changed my life.
         </p>
+        <ul className="list-disc pl-6">
+          <li>
+            <b>Daily life:</b> Lived with a group of ruthlessly optimistic, ambitious founders, researchers and builders who pushed
+            me to chase bigger goals.
+          </li>
+          <li>
+            <b>Venture ecosystem:</b> The house connected me to Boston’s startup and investor community.
+          </li>
+          <li>
+            <b>Beyond the house:</b> Joined the V10 Founders Summit on Mount Hood in Oregon and a cabin trip to Woodstock, New York,
+            hosted by The Residency and Homebrew.
+          </li>
+          <li>
+            <b>Network:</b> Alumni and affiliated founders have gone on to raise from Greylock Partners, Sequoia Capital, General
+            Catalyst, Pear VC, Felicis Ventures and Z Fellows.
+          </li>
+          <li>
+            <b>What I took with me:</b> Friendships, personal growth and the idea for Rice Residency.
+          </li>
+        </ul>
         {/* Group photo and LinkedIn posts share one sideways-scrolling row. */}
-        <LinkedInPostRow posts={harvardStPosts} height={627} className="mt-4">
-          <img
-            src="/images/harvard-st-commons.jpeg"
-            alt="Harvard St Commons Community"
-            className="h-[439px] w-auto max-w-none border border-gray-400 object-cover"
-            loading="lazy"
-          />
-        </LinkedInPostRow>
+        <LinkedInPostRow posts={harvardStPosts} height={627} className="mt-4" />
       </Entry>
 
       <Entry title="Sports" role={sportsRole || undefined}>

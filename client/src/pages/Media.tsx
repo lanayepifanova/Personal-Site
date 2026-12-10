@@ -1,5 +1,5 @@
 import { type ReactNode } from "react";
-import { Instagram, Mail, Youtube } from "lucide-react";
+import { Instagram, Youtube } from "lucide-react";
 import { Entry } from "@/components/Plain";
 import PianoYoutubeSection from "@/components/PianoYoutubeSection";
 import { testimonials } from "@/data/ugc";
@@ -321,6 +321,7 @@ export const reelEmbedUrl = (reel: { id: string; type?: string }) =>
 
 // Spotify episode IDs, from open.spotify.com/episode/<id>.
 export const podcastEpisodes = [
+  { id: "7E90Oe6GYGeCuCiP8Yat1z", title: "From Rice Researcher to Postdoc Leader: Finding Your Voice with Ritika" },
   { id: "55CLVCwAoeL6yx3Bk3SX8E", title: "Leading the First O-Week at Chao College" },
   { id: "5v4E16Gh9doVUpaLUGAFsI", title: "You Don't Have to Be Loud to Be a Leader" },
   { id: "4mkVmlvFkatenaTB2PV74r", title: "From O-Week to Venture Capital: Lessons in Leadership at Rice University" },
@@ -337,7 +338,6 @@ export const episodeUrl = (episode: { id: string }) => `https://open.spotify.com
 const instagramProfile = {
   username: "lana_yaps",
   name: "Lana Yepifanova",
-  email: "yepifanova.lana@gmail.com",
   stats: [
     { value: "14", label: "posts" },
     { value: "22K", label: "followers" },
@@ -346,11 +346,11 @@ const instagramProfile = {
 };
 
 function InstagramProfile() {
-  const { username, name, email, stats } = instagramProfile;
+  const { username, name, stats } = instagramProfile;
   const profileUrl = `https://www.instagram.com/${username}/`;
 
   return (
-    <div className="relative flex h-[388px] w-[288px] flex-col items-center border border-gray-400 bg-white text-center font-sans text-black">
+    <div className="relative flex h-[320px] w-[288px] flex-col items-center border border-gray-400 bg-white text-center font-sans text-black">
       <img src="/images/profile-banner.jpg" alt="" className="h-[96px] w-full object-cover" />
       <a
         href={profileUrl}
@@ -377,8 +377,8 @@ function InstagramProfile() {
         className="-mt-[46px] h-[92px] w-[92px] rounded-full border-4 border-white object-cover"
       />
       <div className="flex w-full flex-1 flex-col items-center px-4 pb-4">
-        <div className="mt-3 text-lg font-bold leading-tight">{username}</div>
-        <div className="text-sm text-gray-600">{name}</div>
+        <div className="mt-3 text-lg font-bold leading-tight">{name}</div>
+        <div className="text-sm text-gray-600">@{username}</div>
         <div className="mt-4 flex w-full justify-around">
           {stats.map((stat) => (
             <div key={stat.label}>
@@ -387,9 +387,6 @@ function InstagramProfile() {
             </div>
           ))}
         </div>
-        <p className="mt-4 text-sm">
-          💌 <a href={`mailto:${email}`}>{email}</a>
-        </p>
         <a
           href={profileUrl}
           target="_blank"
@@ -403,11 +400,10 @@ function InstagramProfile() {
   );
 }
 
-// Hand-built to the same 288x388 as the Instagram card. Update the numbers here when they change.
+// Hand-built to the same 288x320 as the Instagram card. Update the numbers here when they change.
 const youtubeProfile = {
   handle: "lana_yaps",
   name: "Lana Yepifanova",
-  email: "yepifanova.lana@gmail.com",
   stats: [
     { value: "1.32K", label: "subscribers" },
     { value: "Aug 2025", label: "joined" },
@@ -415,11 +411,11 @@ const youtubeProfile = {
 };
 
 function YoutubeProfile() {
-  const { handle, name, email, stats } = youtubeProfile;
+  const { handle, name, stats } = youtubeProfile;
   const channelUrl = `https://www.youtube.com/@${handle}`;
 
   return (
-    <div className="relative flex h-[388px] w-[288px] flex-col items-center border border-gray-400 bg-white text-center font-sans text-black">
+    <div className="relative flex h-[320px] w-[288px] flex-col items-center border border-gray-400 bg-white text-center font-sans text-black">
       <img src="/images/profile-banner.jpg" alt="" className="h-[96px] w-full object-cover" />
       <a
         href={channelUrl}
@@ -446,9 +442,6 @@ function YoutubeProfile() {
             </div>
           ))}
         </div>
-        <p className="mt-4 text-sm">
-          💌 <a href={`mailto:${email}`}>{email}</a>
-        </p>
         <a
           href={channelUrl}
           target="_blank"
@@ -462,11 +455,10 @@ function YoutubeProfile() {
   );
 }
 
-// Hand-built to the same 288x388 as the Instagram and YouTube cards. Update the numbers here when they change.
+// Hand-built to the same 288x320 as the Instagram and YouTube cards. Update the numbers here when they change.
 const tiktokProfile = {
   username: "lana_yaps",
   name: "Lana Yepifanova",
-  email: "yepifanova.lana@gmail.com",
   stats: [
     { value: "13", label: "following" },
     { value: "364", label: "followers" },
@@ -475,11 +467,11 @@ const tiktokProfile = {
 };
 
 function TikTokProfile() {
-  const { username, name, email, stats } = tiktokProfile;
+  const { username, name, stats } = tiktokProfile;
   const profileUrl = `https://www.tiktok.com/@${username}`;
 
   return (
-    <div className="relative flex h-[388px] w-[288px] flex-col items-center border border-gray-400 bg-white text-center font-sans text-black">
+    <div className="relative flex h-[320px] w-[288px] flex-col items-center border border-gray-400 bg-white text-center font-sans text-black">
       <img src="/images/profile-banner.jpg" alt="" className="h-[96px] w-full object-cover" />
       <a
         href={profileUrl}
@@ -511,8 +503,8 @@ function TikTokProfile() {
         className="-mt-[46px] h-[92px] w-[92px] rounded-full border-4 border-white object-cover"
       />
       <div className="flex w-full flex-1 flex-col items-center px-4 pb-4">
-        <div className="mt-3 text-lg font-bold leading-tight">{username}</div>
-        <div className="text-sm text-gray-600">{name}</div>
+        <div className="mt-3 text-lg font-bold leading-tight">{name}</div>
+        <div className="text-sm text-gray-600">@{username}</div>
         <div className="mt-4 flex w-full justify-around">
           {stats.map((stat) => (
             <div key={stat.label}>
@@ -521,14 +513,72 @@ function TikTokProfile() {
             </div>
           ))}
         </div>
-        <p className="mt-4 text-sm">
-          💌 <a href={`mailto:${email}`}>{email}</a>
-        </p>
         <a
           href={profileUrl}
           target="_blank"
           rel="noopener noreferrer"
           className="mt-auto block w-full rounded-lg bg-[#fe2c55] py-2 text-sm font-semibold !text-white !no-underline"
+        >
+          Follow
+        </a>
+      </div>
+    </div>
+  );
+}
+
+// Hand-built to the same 288x320 as the other profile cards. Update the numbers here when they change.
+const xProfile = {
+  handle: "lana_yaps",
+  name: "Lana Yepifanova",
+  stats: [
+    { value: "5", label: "posts" },
+    { value: "263", label: "followers" },
+    { value: "179", label: "following" },
+  ],
+};
+
+function XProfile() {
+  const { handle, name, stats } = xProfile;
+  const profileUrl = `https://x.com/${handle}`;
+
+  return (
+    <div className="relative flex h-[320px] w-[288px] flex-col items-center border border-gray-400 bg-white text-center font-sans text-black">
+      <img src="/images/profile-banner.jpg" alt="" className="h-[96px] w-full object-cover" />
+      <a
+        href={profileUrl}
+        target="_blank"
+        rel="noopener noreferrer"
+        aria-label={`@${handle} on X`}
+        className="absolute right-3 top-3 rounded-md bg-white p-1"
+      >
+        <svg viewBox="0 0 24 24" className="h-6 w-6" aria-hidden>
+          <path
+            fill="#000"
+            d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z"
+          />
+        </svg>
+      </a>
+      <img
+        src="/images/instagram-avatar.png"
+        alt={`${name} on X`}
+        className="-mt-[46px] h-[92px] w-[92px] rounded-full border-4 border-white object-cover"
+      />
+      <div className="flex w-full flex-1 flex-col items-center px-4 pb-4">
+        <div className="mt-3 text-lg font-bold leading-tight">{name}</div>
+        <div className="text-sm text-gray-600">@{handle}</div>
+        <div className="mt-4 flex w-full justify-around">
+          {stats.map((stat) => (
+            <div key={stat.label}>
+              <div className="text-base font-bold leading-tight">{stat.value}</div>
+              <div className="text-xs text-gray-600">{stat.label}</div>
+            </div>
+          ))}
+        </div>
+        <a
+          href={profileUrl}
+          target="_blank"
+          rel="noopener noreferrer"
+          className="mt-auto block w-full rounded-lg bg-black py-2 text-sm font-semibold !text-white !no-underline"
         >
           Follow
         </a>
@@ -575,50 +625,44 @@ function Popout({ id, title, children }: { id: string; title: string; children: 
   );
 }
 
-// The whole, uncropped headshot sets the card's size (360px wide is about the profile cards'
-// height); the contact details on the right are sized to fill the space beside it.
-function ContactCard() {
-  const email = "yepifanova.lana@gmail.com";
+// Reel IDs, in the order the profile shows them. Paste the ID from instagram.com/reel/<id>.
+const instagramReels = [
+  "DRdc6SXD8Sr",
+  "Dgiah9MB11j",
+  "DgeM1qqByGo",
+  "DgVeUgFhinV",
+  "DgGhVY4BMIu",
+  "Dc83ZgatGgJ",
+  "Dcr-LGDBLTo",
+  "DcnEIpgsMON",
+  "DcW9vDoIDUB",
+  "DcG-wgjIGLG",
+  "DcEMm31IPjM",
+  "DcCmZeDoh_T",
+  "DT_RnS5gcZP",
+];
 
+// One sideways-scrolling row: the four profile cards in a 2x2 block, then the Instagram reels.
+function ProfileGallery() {
   return (
-    <div className="flex border border-gray-400 bg-white font-sans text-black">
-      <img
-        src="/images/ugc-headshot.jpg"
-        alt="Lana Yepifanova"
-        className="h-auto w-[360px] shrink-0 self-start border-r border-gray-400"
-      />
-      <div className="flex w-[300px] flex-col p-6">
-        <div className="flex items-center gap-2 text-2xl font-bold leading-tight">
-          <Mail className="h-7 w-7" aria-hidden />
-          Contact
-        </div>
-        <a href={`mailto:${email}`} className="mt-3 whitespace-nowrap text-base">
-          {email}
-        </a>
-        <p className="mt-5 text-lg leading-snug">For sponsored videos, launches, and long-term partnerships.</p>
-        <p className="mt-3 text-lg leading-snug text-gray-600">
-          I usually reply within <span className="whitespace-nowrap">24–48 hours</span>.
-        </p>
-        <a
-          href={`mailto:${email}`}
-          className="mt-auto block w-full rounded-lg bg-black py-3 text-center text-base font-semibold !text-white !no-underline"
-        >
-          Email me
-        </a>
+    <div className="plain-row items-start gap-4" role="group" aria-label="Profiles and Instagram reels">
+      {/* Two by two, scaled to the reels' 600px: 2 × 320 + 16 gap = 656. */}
+      <div className="grid grid-cols-2 gap-4" style={{ zoom: 600 / 656 }}>
+        <InstagramProfile />
+        <YoutubeProfile />
+        <TikTokProfile />
+        <XProfile />
       </div>
-    </div>
-  );
-}
-
-// Profile cards for the Personal Branding entry, with the contact card at the end of the row.
-export function ProfileCards({ lastCard }: { lastCard?: ReactNode }) {
-  // The profile cards always sit side by side; on phones the row scrolls sideways. all three cards are hand-built at a fixed 288x388.
-  return (
-    <div className="plain-row items-start gap-4">
-      <InstagramProfile />
-      <TikTokProfile />
-      <YoutubeProfile />
-      {lastCard}
+      {instagramReels.map((id, index) => (
+        <div key={id} className="video-frame video-frame-full">
+          <iframe
+            src={`https://www.instagram.com/reel/${id}/embed/`}
+            title={`Instagram reel ${index + 1}`}
+            allowFullScreen
+            loading="lazy"
+          />
+        </div>
+      ))}
     </div>
   );
 }
@@ -646,25 +690,41 @@ export function PodcastEpisodes() {
   );
 }
 
-export const uilgDescription =
-  "Ultimate Ivy League Guide is one of the fastest-growing college admissions mentorship companies, featured in Forbes, Business Insider, Yahoo, and other leading publications for its innovative approach to college admissions. Through personalized coaching, strategic planning, and its signature Narrative Method, the company empowers students to build standout applications that showcase their unique strengths and long-term potential.";
-export const leadingOwlsDescription =
-  "The Leading Owls Podcast is the official leadership podcast of the Doerr Institute for New Leaders at Rice University, showcasing the students, faculty, alumni, and professionals who are shaping the future through leadership. Episodes are available on Spotify, Apple Podcasts, YouTube, Amazon Music, and other major podcast platforms.";
-
 export default function MediaSection() {
   return (
     <div className="space-y-10">
-      <Entry title="Lana Yepifanova (@lana_yaps)" role="Personal Branding">
+      <Entry title="Personal Branding" role="Marketing, Brand & Video">
         <p>
-          I make short-form videos about tech, recent news, and startups on Instagram, TikTok, and YouTube. I'm working
-          on two new series: one where I learn technical concepts and explain them to a nontechnical audience, and one
-          where I document building hardware projects. I also make UGC videos for tech, finance, and educational
-          companies, including Kalshi, Manus AI, Moonshot AI, Runable, Genspark, and Lilys AI. Here are my{" "}
+          As @lana_yaps, I make short videos on chips, data centers, GPU prices and the capital behind them,
+          translating the AI buildout between Wall Street and the founders and builders creating it. Here are my{" "}
           <PopoutLink target="demographics">demographics</PopoutLink> and{" "}
           <PopoutLink target="testimonials">testimonials</PopoutLink>.
         </p>
+        <ul className="list-disc pl-6">
+          <li>
+            <b>Video:</b> Write, host and edit explainers that turn dense subjects like GPU pricing and data center financing
+            into short clips, with captions and framing native to Reels, Shorts, TikTok, X and LinkedIn, and pull quotes
+            flagged for follow-ups.
+          </li>
+          <li>
+            <b>Brand partnerships:</b> Run sponsored campaigns from idea to delivery for companies including Manus AI, Kalshi,
+            Moonshot AI, Runable and Genspark, with script revisions, retakes and turnarounds as fast as 6 hours.
+          </li>
+          <li>
+            <b>Design and AI:</b> Make social graphics, slide visuals and campaign assets, using AI image, video and audio tools
+            with precise prompts, iterating until the output is ready to publish and testing new tools as they come out.
+          </li>
+          <li>
+            <b>Operations:</b> Run the content calendar across platforms and campaigns, keep project files and asset libraries
+            organized for easy handoff, and proofread names, figures and brand consistency before anything goes out.
+          </li>
+          <li>
+            <b>Growth:</b> Track what performs, keep what works and test the next idea, building to 22K Instagram followers
+            with an audience that is 92% US-based.
+          </li>
+        </ul>
         <div className="mt-4">
-          <ProfileCards lastCard={<ContactCard />} />
+          <ProfileGallery />
         </div>
         <Popout id="demographics" title="Demographics">
           <div className="grid grid-cols-1 items-start gap-4 sm:grid-cols-2">
@@ -707,27 +767,93 @@ export default function MediaSection() {
       </Entry>
 
       <Entry title="Ultimate Ivy League Guide" role="Content Creator">
-        <p>{uilgDescription}</p>
+        <p>
+          <a href="https://www.ultimateivyleagueguide.com" target="_blank" rel="noopener noreferrer">
+            Ultimate Ivy League Guide
+          </a>{" "}
+          is a college admissions coaching company featured in Forbes, Business Insider and Yahoo. I create its short-form
+          video.
+        </p>
+        <ul className="list-disc pl-6">
+          <li>
+            <b>The business:</b> Founder Elise Pham, a first-generation applicant admitted to Harvard, started it as a free social
+            media page and turned it into a company in 2024. Coaches now teach her Narrative Method to students from middle
+            school through college transfer.
+          </li>
+          <li>
+            <b>How content supports it:</b> The company grew out of social media, and short video is still how students and families
+            meet it: each reel gives useful advice for free, builds trust and points toward its guides, essay reviews and
+            strategy calls.
+          </li>
+          <li>
+            <b>Content:</b> Turn broad, stressful topics like essays, campus life and applying to selective schools into short reels
+            with one clear takeaway each.
+          </li>
+          <li>
+            <b>Production:</b> Script, film, edit and caption each video, from the opening hook that stops the scroll to the final
+            cut.
+          </li>
+          <li>
+            <b>Brand:</b> Present the company on camera in a voice that fits its mentorship focus, speaking to students as someone
+            who has recently been through the process.
+          </li>
+          <li>
+            <b>Publishing:</b> Deliver a steady stream of platform-ready videos for Instagram, with dozens shown below.
+          </li>
+        </ul>
         <div className="plain-row mt-4">
           {reels.map((reel) => (
-            <iframe
-              key={reel.id}
-              src={reelEmbedUrl(reel)}
-              title={`Instagram reel ${reel.id}`}
-              className="h-[600px] w-[300px] border border-gray-400 bg-white"
-              allowFullScreen
-              loading="lazy"
-            >
-              <a href={reel.url} target="_blank" rel="noopener noreferrer">
-                View this reel on Instagram
-              </a>
-            </iframe>
+            <div key={reel.id} className="video-frame video-frame-full">
+              <iframe
+                src={reelEmbedUrl(reel)}
+                title={`Instagram reel ${reel.id}`}
+                allowFullScreen
+                loading="lazy"
+              >
+                <a href={reel.url} target="_blank" rel="noopener noreferrer">
+                  View this reel on Instagram
+                </a>
+              </iframe>
+            </div>
           ))}
         </div>
       </Entry>
 
       <Entry title="Leading Owls Podcast" role="Podcast Host">
-        <p>{leadingOwlsDescription}</p>
+        <p>
+          I host the leadership podcast of the{" "}
+          <a href="https://doerr.rice.edu" target="_blank" rel="noopener noreferrer">
+            Doerr Institute for New Leaders
+          </a>{" "}
+          at Rice University, with new episodes on Tuesdays on Spotify, Apple Podcasts, YouTube and Amazon Music.
+        </p>
+        <ul className="list-disc pl-6">
+          <li>
+            <b>The institute:</b> Established in 2015 with a gift from alumni Ann and John Doerr, it develops Rice students as leaders
+            through coaching, training and evidence-based programs that are open to every student.
+          </li>
+          <li>
+            <b>How content supports it:</b> The show turns that mission into stories students can use. Hearing peers describe their
+            wins and setbacks makes leadership feel attainable, especially for those who do not yet see themselves as
+            leaders, and introduces them to the institute.
+          </li>
+          <li>
+            <b>Hosting:</b> Lead long-form conversations with students, faculty, alumni and professionals about how they learned to
+            lead, keeping each one focused and natural.
+          </li>
+          <li>
+            <b>Preparation:</b> Research each guest’s background and shape the questions and flow of the episode around the story
+            only they can tell.
+          </li>
+          <li>
+            <b>Storytelling:</b> Draw out specific lessons, from leading a first O-Week and avoiding burnout to finding your voice
+            without being loud and moving into venture capital.
+          </li>
+          <li>
+            <b>Collaboration:</b> Represent the Doerr Institute, coordinating with guests and putting people at ease before and
+            during recording.
+          </li>
+        </ul>
         <div className="mt-4">
           <PodcastEpisodes />
         </div>

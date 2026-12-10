@@ -170,19 +170,6 @@ export default function EngineeringSection() {
       link: "https://www.jll.com"
     },
     {
-      id: "oedk",
-      company: "OEDK",
-      role: "PTeam Engineering Design",
-      period: "Fall 2024",
-      description: (
-        <>
-          Prototyped <a href="https://drive.google.com/file/d/17fsBsH7Nt-mXkGrkUw4udXAdj7qYPc7b/view?usp=sharing" target="_blank" rel="noopener noreferrer">physical therapy device</a> for ACL <a href="https://drive.google.com/file/d/1b9m1CscqHZlpnkWmerCBImh4eDdtn26J/view?usp=sharing" target="_blank" rel="noopener noreferrer">rehabilitation</a> program, advised by Dr. Andi Gobin.
-        </>
-      ),
-      image: "/images/oedk-assembly.png",
-      link: "https://oedk.rice.edu"
-    },
-    {
       id: "mixo-ads",
       company: "Mixo Ads AI",
       role: "Founder's Associate",

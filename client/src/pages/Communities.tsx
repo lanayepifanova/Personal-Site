@@ -399,7 +399,7 @@ export default function CommunitiesSection() {
             <b>Outcomes:</b> 2.5M+ raised by residents, 3 accepted to a16z speedrun, 1 into YC S26 and 7 into the Rice Summer Venture Studio.
           </li>
           <li>
-            <b>Accelerator-backed:</b> Magma (YC S26, data), Truli (a16z SR007, supplement regtech) and a stealth startup (a16z SR007, hospital robotics).
+            <b>VC-backed:</b> Magma (YC S26, data), Truli (a16z SR007, supplement regtech) and a stealth startup (a16z SR007, hospital robotics).
           </li>
           <li>
             <b>Acquisitions:</b> Unitbot (sold, property management), Sparkline (sold, fitness studio automation) and BestFit Learning (sale pending, homeschooling).

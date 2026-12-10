@@ -1,7 +1,7 @@
 import { useEffect, useRef, type ReactNode } from "react";
 import { Entry, PhotoRow } from "@/components/Plain";
-import { Link, useLocation } from "wouter";
-import { atlasLocations, slugifyTravelCity } from "@/data/travelLocations";
+import { Link } from "wouter";
+import { atlasLocations } from "@/data/travelLocations";
 import "maplibre-gl/dist/maplibre-gl.css";
 
 type GalleryItem = {
@@ -74,7 +74,6 @@ function LinkedInPostRow({
 
 export default function CommunitiesSection() {
   const mapContainerRef = useRef<HTMLDivElement | null>(null);
-  const [, setLocation] = useLocation();
 
   useEffect(() => {
     if (!mapContainerRef.current) return;
@@ -120,16 +119,13 @@ export default function CommunitiesSection() {
         markerElement.type = "button";
         markerElement.setAttribute("aria-label", `${location.city}, ${location.country}`);
         markerElement.className =
-          "group relative block h-7 w-7 cursor-pointer border-0 bg-transparent p-0 outline-none focus-visible:ring-2 focus-visible:ring-red-300 focus-visible:ring-offset-2 focus-visible:ring-offset-transparent";
+          "group relative block h-7 w-7 cursor-default hover:z-10 focus:z-10 border-0 bg-transparent p-0 outline-none focus-visible:ring-2 focus-visible:ring-red-300 focus-visible:ring-offset-2 focus-visible:ring-offset-transparent";
         markerElement.innerHTML = `
           <span class="absolute left-1/2 top-0 block h-5 w-5 -translate-x-1/2 rounded-full border border-red-900 bg-red-600 shadow-[0_1px_4px_rgba(0,0,0,0.35)] transition-all duration-200 ease-out group-hover:scale-110 group-hover:shadow-[0_0_0_6px_rgba(220,38,38,0.14),0_8px_18px_rgba(0,0,0,0.28)] group-hover:bg-red-500 group-focus-visible:scale-110 group-focus-visible:shadow-[0_0_0_6px_rgba(220,38,38,0.14),0_8px_18px_rgba(0,0,0,0.28)] group-focus-visible:bg-red-500"></span>
           <span class="absolute left-1/2 top-3.5 block h-3.5 w-3.5 -translate-x-1/2 rotate-45 border-b border-r border-red-900 bg-red-600 transition-all duration-200 ease-out group-hover:scale-110 group-hover:bg-red-500 group-focus-visible:scale-110 group-focus-visible:bg-red-500"></span>
           <span class="absolute left-1/2 top-1.5 block h-2 w-2 -translate-x-1/2 rounded-full bg-white transition-all duration-200 ease-out group-hover:scale-125 group-focus-visible:scale-125"></span>
+          <span class="pointer-events-none absolute bottom-full left-1/2 mb-1 -translate-x-1/2 whitespace-nowrap border border-gray-400 bg-white px-2 py-0.5 text-[14px] text-black opacity-0 group-hover:opacity-100 group-focus:opacity-100">${location.city}</span>
         `;
-        const citySlug = slugifyTravelCity(location.city);
-        markerElement.addEventListener("click", () => {
-          setLocation(`/communities/travel/${citySlug}`);
-        });
 
         const marker = new maplibregl.Marker({
           element: markerElement,
@@ -160,7 +156,7 @@ export default function CommunitiesSection() {
       isMounted = false;
       cleanup();
     };
-  }, [setLocation]);
+  }, []);
   const sportsPhotos: GalleryItem[] = [
     {
       title: "Co-Ed Varsity Wrestling",
@@ -494,7 +490,7 @@ export default function CommunitiesSection() {
       </Entry>
 
       <Entry title="Travel Documentation">
-        <p>Click on a pin to see photos from that place.</p>
+        <p>Hover over a pin to see the city.</p>
         <div
           ref={mapContainerRef}
           className="relative mt-4 aspect-[16/10] min-h-[300px] w-full max-w-[960px] overflow-hidden border border-gray-400 bg-gray-50"

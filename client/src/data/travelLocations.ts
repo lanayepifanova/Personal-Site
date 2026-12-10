@@ -5,7 +5,6 @@ export type TravelLocation = {
   lon: number;
   offsetX?: string;
   offsetY?: string;
-  photos?: string[];
 };
 
 export const atlasLocations: TravelLocation[] = [
@@ -146,26 +145,6 @@ export const atlasLocations: TravelLocation[] = [
     country: "Iceland",
     lat: 64.1466,
     lon: -21.9426,
-    photos: [
-      "/images/travel/reykjavik/01-aurora-portrait.jpg",
-      "/images/travel/reykjavik/02-roommate-souvenir.jpg",
-      "/images/travel/reykjavik/03-aurora-wide.jpg",
-      "/images/travel/reykjavik/04-icelandair-snow.jpg",
-      "/images/travel/reykjavik/05-cafe-wrap.jpg",
-      "/images/travel/reykjavik/06-cafe-yogurt.jpg",
-      "/images/travel/reykjavik/07-snowy-street-sunset.jpg",
-      "/images/travel/reykjavik/08-lit-church-night.jpg",
-      "/images/travel/reykjavik/09-aurora-snowbank.jpg",
-      "/images/travel/reykjavik/10-snowy-river.jpg",
-      "/images/travel/reykjavik/11-snowy-forest.jpg",
-      "/images/travel/reykjavik/12-sun-over-snow.jpg",
-      "/images/travel/reykjavik/13-snowy-field-sun.jpg",
-      "/images/travel/reykjavik/14-cafe-french-toast.jpg",
-      "/images/travel/reykjavik/15-mountain-snow.jpg",
-      "/images/travel/reykjavik/16-pink-mountain-sky.jpg",
-      "/images/travel/reykjavik/17-croissants.jpg",
-      "/images/travel/reykjavik/18-breakfast-table.jpg",
-    ],
   },
   {
     city: "Mexico City",
@@ -246,9 +225,3 @@ export const atlasLocations: TravelLocation[] = [
     lon: -6.2603,
   },
 ];
-
-export const slugifyTravelCity = (city: string) =>
-  city.toLowerCase().replace(/[^a-z0-9]+/g, "-").replace(/^-+|-+$/g, "");
-
-export const getTravelLocationBySlug = (slug: string) =>
-  atlasLocations.find((location) => slugifyTravelCity(location.city) === slug);

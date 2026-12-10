@@ -3,7 +3,6 @@ import { Redirect, Route, Switch } from "wouter";
 import ErrorBoundary from "./components/ErrorBoundary";
 import { ThemeProvider } from "./contexts/ThemeContext";
 import Home, { CommunitiesPage, ProjectsPage, MediaPage, ResumePage } from "./pages/Home";
-import TravelDestination from "./pages/TravelDestination";
 import Layout from "./components/Layout";
 import ExploreItem from "./pages/ExploreItem";
 
@@ -19,7 +18,6 @@ function Routes() {
       <Route path="/media" component={MediaPage} />
       <Route path="/communities" component={CommunitiesPage} />
       <Route path="/explore/:slug" component={ExploreItem} />
-      <Route path="/communities/travel/:city" component={TravelDestination} />
       <Route component={NotFound} />
     </Switch>
   );

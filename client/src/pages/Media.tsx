@@ -319,15 +319,15 @@ export const reels = [
 export const reelEmbedUrl = (reel: { id: string; type?: string }) =>
   `https://www.instagram.com/${reel.type ?? "reel"}/${reel.id}/embed/`;
 
-// Spotify episode IDs, from open.spotify.com/episode/<id>.
+// Spotify episode IDs, from open.spotify.com/episode/<id>. Listed oldest first.
 export const podcastEpisodes = [
-  { id: "7E90Oe6GYGeCuCiP8Yat1z", title: "From Rice Researcher to Postdoc Leader: Finding Your Voice with Ritika" },
   { id: "55CLVCwAoeL6yx3Bk3SX8E", title: "Leading the First O-Week at Chao College" },
   { id: "5v4E16Gh9doVUpaLUGAFsI", title: "You Don't Have to Be Loud to Be a Leader" },
   { id: "4mkVmlvFkatenaTB2PV74r", title: "From O-Week to Venture Capital: Lessons in Leadership at Rice University" },
   { id: "19ShQZhidfR6x2PD86HRRE", title: "Leading with Purpose: Building Community and Taking Chances at Rice University with Aliq" },
   { id: "3Zns9GKg0YWFeIgmm0L0hW", title: "Leadership, Lessons, and Learning to Avoid Burnout at Rice" },
   { id: "5wcRk3yNw1OJ5sy0jJlOY9", title: "Leadership Starts with Putting People First with Rice University O-Week Coordinator Prasanna" },
+  { id: "7E90Oe6GYGeCuCiP8Yat1z", title: "From Rice Researcher to Postdoc Leader: Finding Your Voice with Ritika" },
 ];
 
 export const episodeEmbedUrl = (episode: { id: string }) => `https://open.spotify.com/embed/episode/${episode.id}`;

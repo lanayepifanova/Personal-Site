@@ -661,6 +661,9 @@ export default function MediaSection() {
       </Entry>
 
       <Entry title="Ultimate Ivy League Guide" role="Content Creator">
+        <p>
+          Ultimate Ivy League Guide is one of the fastest-growing college admissions mentorship companies, featured in Forbes, Business Insider, Yahoo, and other leading publications for its innovative approach to college admissions. Through personalized coaching, strategic planning, and its signature Narrative Method, the company empowers students to build standout applications that showcase their unique strengths and long-term potential.
+        </p>
         <div className="plain-row mt-4">
           {reels.map((reel) => (
             <div key={reel.id} className="video-frame video-frame-full">
@@ -680,6 +683,9 @@ export default function MediaSection() {
       </Entry>
 
       <Entry title="Leading Owls Podcast" role="Podcast Host">
+        <p>
+          The Leading Owls Podcast is the official leadership podcast of the Doerr Institute for New Leaders at Rice University, showcasing the students, faculty, alumni, and professionals who are shaping the future through leadership. Episodes are available on Spotify, Apple Podcasts, YouTube, Amazon Music, and other major podcast platforms.
+        </p>
         <div className="mt-4">
           <PodcastEpisodes />
         </div>

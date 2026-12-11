@@ -1,4 +1,3 @@
-import { Instagram, Youtube } from "lucide-react";
 import { Entry } from "@/components/Plain";
 import PianoYoutubeSection from "@/components/PianoYoutubeSection";
 
@@ -332,260 +331,6 @@ export const podcastEpisodes = [
 export const episodeEmbedUrl = (episode: { id: string }) => `https://open.spotify.com/embed/episode/${episode.id}`;
 export const episodeUrl = (episode: { id: string }) => `https://open.spotify.com/episode/${episode.id}`;
 
-// Instagram's own profile embed (instagram.com/lana_yaps/embed/) crashes in their script and renders
-// blank, so this is a hand-built card instead. Update the numbers here when they change.
-const instagramProfile = {
-  username: "lana_yaps",
-  name: "Lana Yepifanova",
-  stats: [
-    { value: "14", label: "posts" },
-    { value: "22K", label: "followers" },
-    { value: "334", label: "following" },
-  ],
-};
-
-function InstagramProfile() {
-  const { username, name, stats } = instagramProfile;
-  const profileUrl = `https://www.instagram.com/${username}/`;
-
-  return (
-    <div className="relative flex h-[320px] w-[288px] flex-col items-center border border-gray-400 bg-white text-center font-sans text-black">
-      <img src="/images/profile-banner.jpg" alt="" className="h-[96px] w-full object-cover" />
-      <a
-        href={profileUrl}
-        target="_blank"
-        rel="noopener noreferrer"
-        aria-label={`@${username} on Instagram`}
-        className="absolute right-3 top-3 rounded-md bg-white p-1"
-      >
-        {/* Instagram's brand gradient, bottom-left to top-right, used as the icon's stroke. */}
-        <svg width="0" height="0" className="absolute" aria-hidden>
-          <linearGradient id="instagram-gradient" x1="0" y1="1" x2="1" y2="0">
-            <stop offset="0" stopColor="#feda75" />
-            <stop offset="0.25" stopColor="#fa7e1e" />
-            <stop offset="0.5" stopColor="#d62976" />
-            <stop offset="0.75" stopColor="#962fbf" />
-            <stop offset="1" stopColor="#4f5bd5" />
-          </linearGradient>
-        </svg>
-        <Instagram className="h-6 w-6" stroke="url(#instagram-gradient)" aria-hidden />
-      </a>
-      <img
-        src="/images/instagram-avatar.png"
-        alt={`${name} on Instagram`}
-        className="-mt-[46px] h-[92px] w-[92px] rounded-full border-4 border-white object-cover"
-      />
-      <div className="flex w-full flex-1 flex-col items-center px-4 pb-4">
-        <div className="mt-3 text-lg font-bold leading-tight">{name}</div>
-        <div className="text-sm text-gray-600">@{username}</div>
-        <div className="mt-4 flex w-full justify-around">
-          {stats.map((stat) => (
-            <div key={stat.label}>
-              <div className="text-base font-bold leading-tight">{stat.value}</div>
-              <div className="text-xs text-gray-600">{stat.label}</div>
-            </div>
-          ))}
-        </div>
-        <a
-          href={profileUrl}
-          target="_blank"
-          rel="noopener noreferrer"
-          className="mt-auto block w-full rounded-lg bg-[#0095f6] py-2 text-sm font-semibold !text-white !no-underline"
-        >
-          View profile
-        </a>
-      </div>
-    </div>
-  );
-}
-
-// Hand-built to the same 288x320 as the Instagram card. Update the numbers here when they change.
-const youtubeProfile = {
-  handle: "lana_yaps",
-  name: "Lana Yepifanova",
-  stats: [
-    { value: "1.32K", label: "subscribers" },
-    { value: "Aug 2025", label: "joined" },
-  ],
-};
-
-function YoutubeProfile() {
-  const { handle, name, stats } = youtubeProfile;
-  const channelUrl = `https://www.youtube.com/@${handle}`;
-
-  return (
-    <div className="relative flex h-[320px] w-[288px] flex-col items-center border border-gray-400 bg-white text-center font-sans text-black">
-      <img src="/images/profile-banner.jpg" alt="" className="h-[96px] w-full object-cover" />
-      <a
-        href={channelUrl}
-        target="_blank"
-        rel="noopener noreferrer"
-        aria-label={`@${handle} on YouTube`}
-        className="absolute right-3 top-3 rounded-md bg-white p-1"
-      >
-        <Youtube className="h-6 w-6 text-[#ff0000]" aria-hidden />
-      </a>
-      <img
-        src="/images/youtube-avatar.jpg"
-        alt={`${name} on YouTube`}
-        className="-mt-[46px] h-[92px] w-[92px] rounded-full border-4 border-white object-cover"
-      />
-      <div className="flex w-full flex-1 flex-col items-center px-4 pb-4">
-        <div className="mt-3 text-lg font-bold leading-tight">{name}</div>
-        <div className="text-sm text-gray-600">@{handle}</div>
-        <div className="mt-4 flex w-full justify-around">
-          {stats.map((stat) => (
-            <div key={stat.label}>
-              <div className="text-base font-bold leading-tight">{stat.value}</div>
-              <div className="text-xs text-gray-600">{stat.label}</div>
-            </div>
-          ))}
-        </div>
-        <a
-          href={channelUrl}
-          target="_blank"
-          rel="noopener noreferrer"
-          className="mt-auto block w-full rounded-lg bg-[#ff0000] py-2 text-sm font-semibold !text-white !no-underline"
-        >
-          View channel
-        </a>
-      </div>
-    </div>
-  );
-}
-
-// Hand-built to the same 288x320 as the Instagram and YouTube cards. Update the numbers here when they change.
-const tiktokProfile = {
-  username: "lana_yaps",
-  name: "Lana Yepifanova",
-  stats: [
-    { value: "13", label: "following" },
-    { value: "364", label: "followers" },
-    { value: "8,826", label: "likes" },
-  ],
-};
-
-function TikTokProfile() {
-  const { username, name, stats } = tiktokProfile;
-  const profileUrl = `https://www.tiktok.com/@${username}`;
-
-  return (
-    <div className="relative flex h-[320px] w-[288px] flex-col items-center border border-gray-400 bg-white text-center font-sans text-black">
-      <img src="/images/profile-banner.jpg" alt="" className="h-[96px] w-full object-cover" />
-      <a
-        href={profileUrl}
-        target="_blank"
-        rel="noopener noreferrer"
-        aria-label={`@${username} on TikTok`}
-        className="absolute right-3 top-3 rounded-md bg-white p-1"
-      >
-        <svg viewBox="0 0 24 24" className="h-6 w-6" aria-hidden>
-          <path
-            fill="#25f4ee"
-            transform="translate(-0.8 0.8)"
-            d="M19.6 6.7a4.8 4.8 0 0 1-3.8-4.2V2h-3.4v13.4a2.9 2.9 0 1 1-2-2.8V9.1a6.3 6.3 0 1 0 5.4 6.2V8.9a8.2 8.2 0 0 0 4.8 1.5V7a4.8 4.8 0 0 1-1-.3z"
-          />
-          <path
-            fill="#fe2c55"
-            transform="translate(0.8 -0.8)"
-            d="M19.6 6.7a4.8 4.8 0 0 1-3.8-4.2V2h-3.4v13.4a2.9 2.9 0 1 1-2-2.8V9.1a6.3 6.3 0 1 0 5.4 6.2V8.9a8.2 8.2 0 0 0 4.8 1.5V7a4.8 4.8 0 0 1-1-.3z"
-          />
-          <path
-            fill="#000"
-            d="M19.6 6.7a4.8 4.8 0 0 1-3.8-4.2V2h-3.4v13.4a2.9 2.9 0 1 1-2-2.8V9.1a6.3 6.3 0 1 0 5.4 6.2V8.9a8.2 8.2 0 0 0 4.8 1.5V7a4.8 4.8 0 0 1-1-.3z"
-          />
-        </svg>
-      </a>
-      <img
-        src="/images/instagram-avatar.png"
-        alt={`${name} on TikTok`}
-        className="-mt-[46px] h-[92px] w-[92px] rounded-full border-4 border-white object-cover"
-      />
-      <div className="flex w-full flex-1 flex-col items-center px-4 pb-4">
-        <div className="mt-3 text-lg font-bold leading-tight">{name}</div>
-        <div className="text-sm text-gray-600">@{username}</div>
-        <div className="mt-4 flex w-full justify-around">
-          {stats.map((stat) => (
-            <div key={stat.label}>
-              <div className="text-base font-bold leading-tight">{stat.value}</div>
-              <div className="text-xs text-gray-600">{stat.label}</div>
-            </div>
-          ))}
-        </div>
-        <a
-          href={profileUrl}
-          target="_blank"
-          rel="noopener noreferrer"
-          className="mt-auto block w-full rounded-lg bg-[#fe2c55] py-2 text-sm font-semibold !text-white !no-underline"
-        >
-          Follow
-        </a>
-      </div>
-    </div>
-  );
-}
-
-// Hand-built to the same 288x320 as the other profile cards. Update the numbers here when they change.
-const xProfile = {
-  handle: "lana_yaps",
-  name: "Lana Yepifanova",
-  stats: [
-    { value: "5", label: "posts" },
-    { value: "263", label: "followers" },
-    { value: "179", label: "following" },
-  ],
-};
-
-function XProfile() {
-  const { handle, name, stats } = xProfile;
-  const profileUrl = `https://x.com/${handle}`;
-
-  return (
-    <div className="relative flex h-[320px] w-[288px] flex-col items-center border border-gray-400 bg-white text-center font-sans text-black">
-      <img src="/images/profile-banner.jpg" alt="" className="h-[96px] w-full object-cover" />
-      <a
-        href={profileUrl}
-        target="_blank"
-        rel="noopener noreferrer"
-        aria-label={`@${handle} on X`}
-        className="absolute right-3 top-3 rounded-md bg-white p-1"
-      >
-        <svg viewBox="0 0 24 24" className="h-6 w-6" aria-hidden>
-          <path
-            fill="#000"
-            d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z"
-          />
-        </svg>
-      </a>
-      <img
-        src="/images/instagram-avatar.png"
-        alt={`${name} on X`}
-        className="-mt-[46px] h-[92px] w-[92px] rounded-full border-4 border-white object-cover"
-      />
-      <div className="flex w-full flex-1 flex-col items-center px-4 pb-4">
-        <div className="mt-3 text-lg font-bold leading-tight">{name}</div>
-        <div className="text-sm text-gray-600">@{handle}</div>
-        <div className="mt-4 flex w-full justify-around">
-          {stats.map((stat) => (
-            <div key={stat.label}>
-              <div className="text-base font-bold leading-tight">{stat.value}</div>
-              <div className="text-xs text-gray-600">{stat.label}</div>
-            </div>
-          ))}
-        </div>
-        <a
-          href={profileUrl}
-          target="_blank"
-          rel="noopener noreferrer"
-          className="mt-auto block w-full rounded-lg bg-black py-2 text-sm font-semibold !text-white !no-underline"
-        >
-          Follow
-        </a>
-      </div>
-    </div>
-  );
-}
-
 // Reel IDs: the startup sale first, then by likes, highest to lowest (counted December 2026).
 const instagramReels = [
   "DRdc6SXD8Sr",
@@ -593,6 +338,7 @@ const instagramReels = [
   "DcG-wgjIGLG",
   "DcEMm31IPjM",
   "DgeM1qqByGo",
+  "DgzI58RBzC9",
   "DgVeUgFhinV",
   "DcW9vDoIDUB",
   "Dcr-LGDBLTo",
@@ -603,17 +349,10 @@ const instagramReels = [
   "DgGhVY4BMIu",
 ];
 
-// One sideways-scrolling row: the four profile cards in a 2x2 block, then the Instagram reels.
+// One sideways-scrolling row of Instagram reels.
 function ProfileGallery() {
   return (
-    <div className="plain-row items-start gap-4" role="group" aria-label="Profiles and Instagram reels">
-      {/* Two by two, scaled to the reels' 600px: 2 × 320 + 16 gap = 656. */}
-      <div className="grid grid-cols-2 gap-4" style={{ zoom: 600 / 656 }}>
-        <InstagramProfile />
-        <YoutubeProfile />
-        <TikTokProfile />
-        <XProfile />
-      </div>
+    <div className="plain-row items-start gap-4" role="group" aria-label="Instagram reels">
       {instagramReels.map((id, index) => (
         <div key={id} className="video-frame video-frame-full">
           <iframe
@@ -654,7 +393,7 @@ export function PodcastEpisodes() {
 export default function MediaSection() {
   return (
     <div className="space-y-10">
-      <Entry title="Personal Branding" role="Marketing, Brand & Video">
+      <Entry title="Personal Branding" role="22k Instagram followers">
         <div className="mt-4">
           <ProfileGallery />
         </div>

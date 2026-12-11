@@ -1,4 +1,4 @@
-import { useEffect, useRef, type ReactNode } from "react";
+import { Fragment, useEffect, useRef, type ReactNode } from "react";
 import { Entry, PhotoRow } from "@/components/Plain";
 import { Link } from "wouter";
 import { atlasLocations } from "@/data/travelLocations";
@@ -226,6 +226,12 @@ export default function CommunitiesSection() {
       , Rice Boxing Team, Rice Sailing Team, Intramural Girls Basketball, and the Will Rice Beer Bike Team.
     </>
   );
+  const danceVideos = [
+    "https://www.youtube.com/watch?v=Qs3Z8Mcl5hM",
+    "https://www.youtube.com/watch?v=BZAXumqsj1k",
+    "https://www.youtube.com/watch?v=TbtVj_JWPRE",
+    "https://www.youtube.com/watch?v=l3sHxv4NzfA"
+  ];
   const danceRole = "";
   const danceDescription = (
     <>
@@ -240,7 +246,17 @@ export default function CommunitiesSection() {
       from age 12-18. At Rice University, I am part of the{" "}
       <a href="https://www.instagram.com/basyk.rice/?hl=en" target="_blank" rel="noopener noreferrer">
         BASYK Dance Team
-      </a>{" "}
+      </a>
+      {" ("}
+      {danceVideos.map((url, index) => (
+        <Fragment key={url}>
+          {index > 0 && ", "}
+          <a href={url} target="_blank" rel="noopener noreferrer" aria-label={`BASYK performance video ${index + 1}`}>
+            {index + 1}
+          </a>
+        </Fragment>
+      ))}
+      {") "}
       and joined{" "}
       <a href="https://www.instagram.com/wiesstabletoptheatre/" target="_blank" rel="noopener noreferrer">
         Wiess Tabletop Theatre
@@ -315,14 +331,10 @@ export default function CommunitiesSection() {
       Environmental Alliance.
     </>
   );
-  const danceVideos = [
-    "https://www.youtube.com/embed/Qs3Z8Mcl5hM",
-    "https://www.youtube.com/embed/BZAXumqsj1k",
-    "https://www.youtube.com/embed/TbtVj_JWPRE",
-    "https://www.youtube.com/embed/l3sHxv4NzfA"
-  ];
   const dancePhotos = [
     { title: "Basyk Dance Team", image: "/images/basyk.JPG" },
+    { title: "Basyk Dance Team", image: "/images/basyk2.jpg" },
+    { title: "Basyk Dance Team", image: "/images/basyk3.jpg" },
     { title: "Festival of Nations", image: "/images/festivalofnations.JPG" },
     { title: "Dance", image: "/images/harvard1.JPG" },
     { title: "Dance", image: "/images/harvard2.JPG" },
@@ -460,18 +472,6 @@ export default function CommunitiesSection() {
       <Entry title="Dance" role={danceRole || undefined}>
         {danceDescription && <p>{danceDescription}</p>}
         <div className="plain-row mt-4">
-          {danceVideos.map((url, index) => (
-            <iframe
-              key={url}
-              src={url}
-              title={`Dance Performance ${index + 1}`}
-              frameBorder="0"
-              allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
-              allowFullScreen
-              loading="lazy"
-              className="aspect-video w-72 border border-gray-400"
-            ></iframe>
-          ))}
           {dancePhotos.map((photo) => (
             <img
               key={photo.image}

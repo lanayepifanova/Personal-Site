@@ -331,10 +331,9 @@ export const podcastEpisodes = [
 export const episodeEmbedUrl = (episode: { id: string }) => `https://open.spotify.com/embed/episode/${episode.id}`;
 export const episodeUrl = (episode: { id: string }) => `https://open.spotify.com/episode/${episode.id}`;
 
-// Reel IDs: the startup sale first, then by likes, highest to lowest (counted December 2026).
+// Reel IDs: the startup sale first, then by likes, highest to lowest (counted December 2026); the 28k-likes reel is last.
 const instagramReels = [
   "DRdc6SXD8Sr",
-  "DT_RnS5gcZP",
   "DcG-wgjIGLG",
   "DcEMm31IPjM",
   "DgeM1qqByGo",
@@ -347,6 +346,7 @@ const instagramReels = [
   "DcCmZeDoh_T",
   "Dc83ZgatGgJ",
   "DgGhVY4BMIu",
+  "DT_RnS5gcZP",
 ];
 
 // One sideways-scrolling row of Instagram reels.

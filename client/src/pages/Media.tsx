@@ -394,6 +394,9 @@ export default function MediaSection() {
   return (
     <div className="space-y-10">
       <Entry title="Personal Branding" role="22k Instagram followers">
+        <p>
+          A personal brand is how people come to know your voice, your interests, and your work before they ever meet you. I build mine in public on Instagram, where I share short videos on tech, finance, and history: what is changing in the industry, how money and markets work, and the stories from the past that explain the present. I do it for distribution: a public face means that whatever I build, join, or launch already has an audience to reach.
+        </p>
         <div className="mt-4">
           <ProfileGallery />
         </div>

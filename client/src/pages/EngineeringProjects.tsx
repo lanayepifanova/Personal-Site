@@ -261,7 +261,7 @@ export default function EngineeringProjectsSection() {
               partners show how residents can push for protection.
             </li>
           </ul>
-          <Gallery folder="asb-repairing-leak" count={30} label="Repairing the Leak project document" width={1600} height={2071} className="h-auto w-[min(85vw,460px)]" />
+          <Gallery folder="asb-repairing-leak" count={31} label="Repairing the Leak project document" width={1600} height={2071} className="h-auto w-[min(85vw,460px)]" />
         </Entry>
       </div>
     </div>

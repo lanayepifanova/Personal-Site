@@ -312,6 +312,10 @@ export const reels = [
     id: "DcAMlX_gaZc",
     url: "https://www.instagram.com/reel/DcAMlX_gaZc/?utm_source=ig_web_copy_link&igsh=MzRlODBiNWFlZA==&igsi=MzRlODBiNWFlZA==",
   },
+  {
+    id: "DhLEYiiBv6i",
+    url: "https://www.instagram.com/reel/DhLEYiiBv6i/?utm_source=ig_web_copy_link&dmpr=MzRlODBiNWFlZA==&avpt=MzRlODBiNWFlZA==",
+  },
 ];
 
 export const reelEmbedUrl = (reel: { id: string; type?: string }) =>
@@ -346,6 +350,7 @@ const instagramReels = [
   "DcCmZeDoh_T",
   "Dc83ZgatGgJ",
   "DgGhVY4BMIu",
+  "DhHon_chHRS",
   "DT_RnS5gcZP",
 ];
 
